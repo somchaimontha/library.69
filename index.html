@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MSC Smart Library — ต้นแบบและเอกสาร</title>
+<style>
+  :root { --bg:#0B1224; --card:#131c33; --line:#26314d; --text:#F8FAFC; --muted:#a5b0c7; --primary:#2563EB; --teal:#14B8A6; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:"Noto Sans Thai","Prompt",Inter,system-ui,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+  main { max-width:880px; margin:0 auto; padding:48px 20px 64px; }
+  h1 { font-size:clamp(1.6rem,4vw,2.2rem); margin:0 0 4px; }
+  .sub { color:var(--muted); margin:0 0 24px; }
+  .notice { border:1px solid #8a6d1d; background:#2a2310; color:#f5dc8a; border-radius:10px; padding:12px 16px; margin-bottom:28px; }
+  .cta { display:inline-block; background:var(--primary); color:#fff; text-decoration:none; padding:12px 20px; border-radius:10px; font-weight:600; }
+  .cta:hover, .cta:focus-visible { background:#1d4fd7; outline:2px solid #93b4ff; outline-offset:2px; }
+  h2 { font-size:1.15rem; margin:40px 0 12px; }
+  ul { list-style:none; padding:0; margin:0; display:grid; grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:10px; }
+  li a { display:block; background:var(--card); border:1px solid var(--line); border-radius:10px; padding:12px 14px; color:var(--text); text-decoration:none; }
+  li a:hover, li a:focus-visible { border-color:var(--teal); outline:none; }
+  li small { display:block; color:var(--muted); }
+  footer { margin-top:48px; color:var(--muted); font-size:.9rem; }
+  footer a { color:var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <h1>MSC Smart Library</h1>
+  <p class="sub">ระบบห้องสมุด วิทยาลัยการอาชีพแม่สะเรียง จังหวัดแม่ฮ่องสอน</p>
+
+  <p class="notice" role="note">หน้านี้เป็น <strong>ต้นแบบสำหรับทีมพัฒนา</strong> ใช้ข้อมูลสมมติทั้งหมด ยังไม่ใช่ระบบที่ใช้งานจริงและไม่เชื่อมฐานข้อมูล — ห้ามกรอกข้อมูลจริงของนักเรียน</p>
+
+  <a class="cta" href="examples/MSC_Smart_Library_Demo.html">เปิดต้นแบบหน้าจอ →</a>
+
+  <h2>เอกสารสำหรับทีม</h2>
+  <ul>
+    <li><a href="https://github.com/somchaimontha/library.69/blob/main/docs/MASTER_SPECIFICATION.md">ข้อกำหนดหลัก (SRS)<small>ขอบเขต เมนู กฎธุรกิจ</small></a></li>
+    <li><a href="https://github.com/somchaimontha/library.69/blob/main/docs/WORK_BREAKDOWN.md">แผนงานรายบุคคล<small>87 งาน 13 คน</small></a></li>
+    <li><a href="https://github.com/somchaimontha/library.69/blob/main/docs/DESIGN_SYSTEM.md">Design System<small>สี ฟอนต์ accessibility</small></a></li>
+    <li><a href="https://github.com/somchaimontha/library.69/blob/main/docs/DATABASE_SCHEMA.md">ฐานข้อมูล<small>ตาราง คีย์ ความสัมพันธ์</small></a></li>
+    <li><a href="https://github.com/somchaimontha/library.69/blob/main/docs/API_CONTRACT.md">API Contract<small>สัญญา frontend/backend</small></a></li>
+    <li><a href="https://github.com/somchaimontha/library.69/blob/main/docs/ADMIN_SECURITY.md">ความปลอดภัยหลังบ้าน<small>สิทธิ์และการปรับค่า</small></a></li>
+    <li><a href="https://github.com/somchaimontha/library.69/blob/main/CONTRIBUTING.md">คู่มือพัฒนาร่วมกัน<small>branch, PR, การรับช่วงงาน</small></a></li>
+    <li><a href="https://github.com/somchaimontha/library.69/blob/main/docs/PROJECT_ROADMAP.md">Roadmap<small>แผน 8 Sprint</small></a></li>
+  </ul>
+
+  <footer>ระบบจริงจะเผยแพร่เป็น Google Apps Script Web App ภายใต้บัญชีวิทยาลัย · <a href="https://github.com/somchaimontha/library.69">Repository</a></footer>
+</main>
+</body>
+</html>
