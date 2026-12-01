@@ -22,6 +22,7 @@ export const SECTIONS = [
   'docs/DESIGN_SYSTEM.md',
   'docs/PROJECT_ROADMAP.md',
   'docs/WORK_BREAKDOWN.md',
+  'docs/STUDENT_GUIDE.md',
   'docs/DEPLOYMENT.md',
   'docs/TEST_PLAN.md',
   'docs/USER_MANUAL.md',

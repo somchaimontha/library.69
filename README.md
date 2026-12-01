@@ -4,6 +4,7 @@
 สถานะ: เอกสารข้อกำหนดและ starter kit สำหรับทีม 13 คน ไม่ใช่ระบบพร้อมใช้งานจริง
 
 ## เริ่มต้น
+0. นักเรียนเริ่มที่ [คู่มือเริ่มต้นสำหรับนักเรียน](docs/STUDENT_GUIDE.md)
 1. อ่าน [ข้อกำหนดหลัก](docs/MASTER_SPECIFICATION.md) และ [แผนงานรายบุคคล](docs/WORK_BREAKDOWN.md)
 2. เกอร์สร้าง Private Repository และนำชุดนี้เข้า GitHub โดยตรวจสอบไฟล์ก่อน commit
 3. เฟิร์สและลีตกลง [ฐานข้อมูล](docs/DATABASE_SCHEMA.md) และ [API](docs/API_CONTRACT.md) ก่อนเริ่มเขียนระบบ
@@ -26,6 +27,7 @@
 | [TEST_PLAN](docs/TEST_PLAN.md) | เกณฑ์ทดสอบ |
 | [PROJECT_ROADMAP](docs/PROJECT_ROADMAP.md) | แผน 8 Sprint |
 | [WORK_BREAKDOWN](docs/WORK_BREAKDOWN.md) | งานรายบุคคล 87 งาน |
+| [STUDENT_GUIDE](docs/STUDENT_GUIDE.md) | คู่มือเริ่มต้นนักเรียน: GitHub + VS Code |
 | [USER_MANUAL](docs/USER_MANUAL.md) | ร่างคู่มือผู้ใช้ |
 
 ## ไฟล์ประกอบ

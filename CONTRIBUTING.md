@@ -9,3 +9,11 @@ GitHub private repository เป็น source of truth. main = production; devel
 6. QA ตรวจ UAT; merge main ผ่าน release PR หลังครูอนุมัติ; tag vX.Y.Z
 
 เกอร์กำหนด branch rules, required CI, review และ CODEOWNERS หลังทราบ GitHub usernames จริง. ถ้าแผน GitHub ไม่รองรับ rules ให้ใช้ manual approval และจำกัดผู้ merge. ห้าม push/deploy production โดยตรง. แก้ conflict โดยประสานเจ้าของไฟล์ ไม่ overwrite งานเพื่อน. ไม่ใช้ไฟล์ Excel ข้อมูลจริงเป็น fixture. Definition of Done อยู่ใน SRS.
+
+## ช่วงเปิดสิทธิ์ทุก branch (ชั่วคราว)
+ตอนนี้ยังไม่ตั้ง branch protection: ทุกคนที่มีสิทธิ์ Write push/แก้ได้ทุก branch เพื่อให้รับช่วงงานแทนกันได้เมื่อมีคนลา. กติกาที่ใช้แทน:
+- **ยังคงทำงานผ่าน branch + PR** เข้า develop; ไม่ push ตรงเข้า main และไม่ใช้ `git push --force` บน branch ของผู้อื่น.
+- **รับช่วงงาน**: แจ้ง PM (แชม) และเจ้าของงานใน Issue ก่อน; assign ตัวเองเพิ่มใน Issue; ทำต่อบน branch เดิมของเพื่อน (`git fetch` แล้ว `git switch <branch>`) โดยเพิ่ม commit ต่อท้าย ไม่เขียนทับประวัติ.
+- **ฝากงานก่อนลา**: push งานที่ค้างขึ้น branch (ใส่ `wip:` ในข้อความ commit ได้) และเขียนใน Issue ว่าทำถึงไหน เหลืออะไร ติดอะไร.
+- **Review แทนเจ้าของโมดูล**: ถ้าเจ้าของลา ให้สมาชิกอีกคนรีวิวแทน; งานฐานข้อมูล/ความปลอดภัยต้องให้ครูหรือ PM รีวิวร่วม.
+- เมื่อทีมพร้อม เกอร์ตั้ง branch protection สำหรับ main (ต้องผ่าน PR + CI) โดยยังเปิด develop/feature ให้ทุกคน และกำหนดผู้สำรองของแต่ละโมดูลใน CODEOWNERS.
