@@ -1,0 +1,11 @@
+# คู่มือพัฒนาร่วมกัน
+GitHub private repository เป็น source of truth. main = production; develop = integration; feature/<issue>-<slug>; fix/<issue>-<slug>; docs/<issue>-<slug>. ไม่สร้าง branch รายคนค้างตลอดโครงการ.
+
+1. รับ Issue และตรวจ dependencies; sync develop
+2. `git switch develop` / `git pull --ff-only` / `git switch -c feature/42-book-search`
+3. พัฒนาใน DEV ของตนด้วยข้อมูลสมมติ; commit ขนาดเล็ก เช่น `feat(catalog): add pagination`
+4. ถ้าแก้ `docs/` ให้รัน `node scripts/build-master.mjs` แล้ว commit ไฟล์รวมด้วย; ตรวจ `node scripts/validate.mjs` และ tests ของโมดูล; ตรวจ diff ว่าไม่มี secrets/data
+5. Push branch แล้วเปิด PR เข้า develop อ้าง Issue; reviewer อย่างน้อย 1 คน (DB/security ต้องเจ้าของโมดูล)
+6. QA ตรวจ UAT; merge main ผ่าน release PR หลังครูอนุมัติ; tag vX.Y.Z
+
+เกอร์กำหนด branch rules, required CI, review และ CODEOWNERS หลังทราบ GitHub usernames จริง. ถ้าแผน GitHub ไม่รองรับ rules ให้ใช้ manual approval และจำกัดผู้ merge. ห้าม push/deploy production โดยตรง. แก้ conflict โดยประสานเจ้าของไฟล์ ไม่ overwrite งานเพื่อน. ไม่ใช้ไฟล์ Excel ข้อมูลจริงเป็น fixture. Definition of Done อยู่ใน SRS.

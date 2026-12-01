@@ -1,0 +1,2 @@
+student_code,prefix,first_name,last_name,classroom_id,department_id,level,entry_year,education_status,email
+00123,นาย,ตัวอย่าง,ทดสอบ,CLS-DEMO-01,DEPT-DEMO,ปวช.1,2569,ACTIVE,student@example.invalid

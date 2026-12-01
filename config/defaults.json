@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "timezone": "Asia/Bangkok",
+  "performance": {
+    "pageSize": 24,
+    "maxPageSize": 96,
+    "searchDebounceMs": 350,
+    "maxConcurrentRequests": 3,
+    "initialPayloadMaxBytes": 102400,
+    "importBatchRows": 200
+  },
+  "cacheTtlSeconds": {
+    "publicConfig": 21600,
+    "categories": 1800,
+    "departments": 1800,
+    "announcements": 300,
+    "recommendations": 600,
+    "publicSearch": 120,
+    "summary": 180
+  },
+  "storage": {
+    "budgetBytes": 10737418240,
+    "warningPercent": [
+      75,
+      90,
+      100
+    ],
+    "policies": {
+      "cover": {
+        "maxBytes": 2097152,
+        "maxWidth": 800,
+        "quality": 80,
+        "allowedMimeTypes": [
+          "image/jpeg",
+          "image/png",
+          "image/webp"
+        ],
+        "maxFilesPerRecord": 1
+      },
+      "avatar": {
+        "maxBytes": 1048576,
+        "maxWidth": 400,
+        "quality": 80,
+        "allowedMimeTypes": [
+          "image/jpeg",
+          "image/png",
+          "image/webp"
+        ],
+        "maxFilesPerRecord": 1
+      },
+      "banner": {
+        "maxBytes": 5242880,
+        "maxWidth": 1920,
+        "quality": 85,
+        "allowedMimeTypes": [
+          "image/jpeg",
+          "image/png",
+          "image/webp"
+        ],
+        "maxFilesPerRecord": 1
+      },
+      "pdf": {
+        "maxBytes": 10485760,
+        "maxWidth": null,
+        "quality": null,
+        "allowedMimeTypes": [
+          "application/pdf"
+        ],
+        "maxFilesPerRecord": 5
+      },
+      "ebook": {
+        "maxBytes": 20971520,
+        "maxWidth": null,
+        "quality": null,
+        "allowedMimeTypes": [
+          "application/pdf"
+        ],
+        "maxFilesPerRecord": 1
+      },
+      "excel": {
+        "maxBytes": 10485760,
+        "maxWidth": null,
+        "quality": null,
+        "allowedMimeTypes": [
+          "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "text/csv"
+        ],
+        "maxFilesPerRecord": 1
+      }
+    }
+  },
+  "loanPolicies": {
+    "approved": false,
+    "student": {
+      "maxLoans": 3,
+      "loanDays": 7,
+      "renewalLimit": 1
+    },
+    "teacher": {
+      "maxLoans": 10,
+      "loanDays": 30,
+      "renewalLimit": 2
+    },
+    "reservationPickupDays": 2,
+    "finesEnabled": false
+  }
+}

@@ -1,0 +1,17 @@
+import fs from 'node:fs';
+import assert from 'node:assert/strict';
+import { buildMaster, SECTIONS } from './build-master.mjs';
+const root = new URL('../', import.meta.url);
+const read = path => fs.readFileSync(new URL(path, root), 'utf8');
+const issues = JSON.parse(read('issues.json'));
+const cfg = JSON.parse(read('config/defaults.json'));
+assert.equal(issues.length, 87);
+assert.equal(new Set(issues.map(x=>x.id)).size, issues.length);
+assert.equal(new Set(issues.map(x=>x.owner)).size, 13);
+assert.ok(issues.every(x=>x.title && x.acceptance_criteria && x.dependencies));
+assert.ok(cfg.performance.pageSize <= cfg.performance.maxPageSize);
+assert.ok(cfg.loanPolicies.approved === false);
+for (const [_, path] of read('README.md').matchAll(/\]\((docs\/[^)]+|CONTRIBUTING\.md)\)/g)) assert.ok(read(path).length > 0);
+for (const f of fs.readdirSync(new URL('docs/', root)).filter(f=>f.endsWith('.md'))) assert.ok(SECTIONS.includes(`docs/${f}`), `docs/${f} ไม่อยู่ใน SECTIONS ของ scripts/build-master.mjs`);
+assert.ok(read('MSC_Master_Development_Specification.md').replace(/\r\n/g, '\n') === buildMaster(), 'MSC_Master_Development_Specification.md ไม่ตรงกับ docs/ — รัน node scripts/build-master.mjs');
+console.log(`Validated ${issues.length} tasks, configuration, documentation links, and master spec sync. No runtime app tests performed.`);

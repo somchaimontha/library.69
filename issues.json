@@ -1,0 +1,959 @@
+[
+  {
+    "id": "PM-01",
+    "title": "[PM-01] กำหนดขอบเขต",
+    "owner": "แชม",
+    "role": "PM",
+    "labels": [
+      "team:pm"
+    ],
+    "dependencies": "ตรวจใน Sprint planning",
+    "acceptance_criteria": "ส่งมอบ กำหนดขอบเขต พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "PM-02",
+    "title": "[PM-02] Product Backlog",
+    "owner": "แชม",
+    "role": "PM",
+    "labels": [
+      "team:pm"
+    ],
+    "dependencies": "ตรวจใน Sprint planning",
+    "acceptance_criteria": "ส่งมอบ Product Backlog พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "PM-03",
+    "title": "[PM-03] Sprint และ Milestone",
+    "owner": "แชม",
+    "role": "PM",
+    "labels": [
+      "team:pm"
+    ],
+    "dependencies": "ตรวจใน Sprint planning",
+    "acceptance_criteria": "ส่งมอบ Sprint และ Milestone พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "PM-04",
+    "title": "[PM-04] จัดสรรงาน",
+    "owner": "แชม",
+    "role": "PM",
+    "labels": [
+      "team:pm"
+    ],
+    "dependencies": "ตรวจใน Sprint planning",
+    "acceptance_criteria": "ส่งมอบ จัดสรรงาน พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "PM-05",
+    "title": "[PM-05] ติดตามความเสี่ยง",
+    "owner": "แชม",
+    "role": "PM",
+    "labels": [
+      "team:pm"
+    ],
+    "dependencies": "ตรวจใน Sprint planning",
+    "acceptance_criteria": "ส่งมอบ ติดตามความเสี่ยง พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "PM-06",
+    "title": "[PM-06] ตรวจรับโมดูล",
+    "owner": "แชม",
+    "role": "PM",
+    "labels": [
+      "team:pm"
+    ],
+    "dependencies": "ตรวจใน Sprint planning",
+    "acceptance_criteria": "ส่งมอบ ตรวจรับโมดูล พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "PM-07",
+    "title": "[PM-07] สรุปโครงการ",
+    "owner": "แชม",
+    "role": "PM",
+    "labels": [
+      "team:pm"
+    ],
+    "dependencies": "ตรวจใน Sprint planning",
+    "acceptance_criteria": "ส่งมอบ สรุปโครงการ พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "GH-01",
+    "title": "[GH-01] สร้าง Private Repository",
+    "owner": "เกอร์",
+    "role": "GitHub Master",
+    "labels": [
+      "team:gh"
+    ],
+    "dependencies": "ตรวจใน Sprint planning",
+    "acceptance_criteria": "ส่งมอบ สร้าง Private Repository พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "GH-02",
+    "title": "[GH-02] โครงสร้าง Repository",
+    "owner": "เกอร์",
+    "role": "GitHub Master",
+    "labels": [
+      "team:gh"
+    ],
+    "dependencies": "ตรวจใน Sprint planning",
+    "acceptance_criteria": "ส่งมอบ โครงสร้าง Repository พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "GH-03",
+    "title": "[GH-03] Branch Strategy",
+    "owner": "เกอร์",
+    "role": "GitHub Master",
+    "labels": [
+      "team:gh"
+    ],
+    "dependencies": "ตรวจใน Sprint planning",
+    "acceptance_criteria": "ส่งมอบ Branch Strategy พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "GH-04",
+    "title": "[GH-04] Issue/PR Templates",
+    "owner": "เกอร์",
+    "role": "GitHub Master",
+    "labels": [
+      "team:gh"
+    ],
+    "dependencies": "ตรวจใน Sprint planning",
+    "acceptance_criteria": "ส่งมอบ Issue/PR Templates พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "GH-05",
+    "title": "[GH-05] CODEOWNERS",
+    "owner": "เกอร์",
+    "role": "GitHub Master",
+    "labels": [
+      "team:gh"
+    ],
+    "dependencies": "ตรวจใน Sprint planning",
+    "acceptance_criteria": "ส่งมอบ CODEOWNERS พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "GH-06",
+    "title": "[GH-06] Branch Protection",
+    "owner": "เกอร์",
+    "role": "GitHub Master",
+    "labels": [
+      "team:gh"
+    ],
+    "dependencies": "ตรวจใน Sprint planning",
+    "acceptance_criteria": "ส่งมอบ Branch Protection พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "GH-07",
+    "title": "[GH-07] Projects/Labels",
+    "owner": "เกอร์",
+    "role": "GitHub Master",
+    "labels": [
+      "team:gh"
+    ],
+    "dependencies": "ตรวจใน Sprint planning",
+    "acceptance_criteria": "ส่งมอบ Projects/Labels พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "GH-08",
+    "title": "[GH-08] CI Workflow",
+    "owner": "เกอร์",
+    "role": "GitHub Master",
+    "labels": [
+      "team:gh"
+    ],
+    "dependencies": "ตรวจใน Sprint planning",
+    "acceptance_criteria": "ส่งมอบ CI Workflow พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "GH-09",
+    "title": "[GH-09] clasp/Staging",
+    "owner": "เกอร์",
+    "role": "GitHub Master",
+    "labels": [
+      "team:gh"
+    ],
+    "dependencies": "ตรวจใน Sprint planning",
+    "acceptance_criteria": "ส่งมอบ clasp/Staging พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "GH-10",
+    "title": "[GH-10] Release/Rollback",
+    "owner": "เกอร์",
+    "role": "GitHub Master",
+    "labels": [
+      "team:gh"
+    ],
+    "dependencies": "ตรวจใน Sprint planning",
+    "acceptance_criteria": "ส่งมอบ Release/Rollback พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "SA-01",
+    "title": "[SA-01] รวบรวม requirements",
+    "owner": "เฟิร์ส",
+    "role": "System Analyst",
+    "labels": [
+      "team:sa"
+    ],
+    "dependencies": "ตรวจใน Sprint planning",
+    "acceptance_criteria": "ส่งมอบ รวบรวม requirements พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "SA-02",
+    "title": "[SA-02] SRS",
+    "owner": "เฟิร์ส",
+    "role": "System Analyst",
+    "labels": [
+      "team:sa"
+    ],
+    "dependencies": "ตรวจใน Sprint planning",
+    "acceptance_criteria": "ส่งมอบ SRS พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "SA-03",
+    "title": "[SA-03] Use Case",
+    "owner": "เฟิร์ส",
+    "role": "System Analyst",
+    "labels": [
+      "team:sa"
+    ],
+    "dependencies": "ตรวจใน Sprint planning",
+    "acceptance_criteria": "ส่งมอบ Use Case พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "SA-04",
+    "title": "[SA-04] DFD",
+    "owner": "เฟิร์ส",
+    "role": "System Analyst",
+    "labels": [
+      "team:sa"
+    ],
+    "dependencies": "ตรวจใน Sprint planning",
+    "acceptance_criteria": "ส่งมอบ DFD พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "SA-05",
+    "title": "[SA-05] Business Rules",
+    "owner": "เฟิร์ส",
+    "role": "System Analyst",
+    "labels": [
+      "team:sa"
+    ],
+    "dependencies": "ตรวจใน Sprint planning",
+    "acceptance_criteria": "ส่งมอบ Business Rules พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "SA-06",
+    "title": "[SA-06] API Contract",
+    "owner": "เฟิร์ส",
+    "role": "System Analyst",
+    "labels": [
+      "team:sa"
+    ],
+    "dependencies": "ตรวจใน Sprint planning",
+    "acceptance_criteria": "ส่งมอบ API Contract พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "SA-07",
+    "title": "[SA-07] Data Loading Priority",
+    "owner": "เฟิร์ส",
+    "role": "System Analyst",
+    "labels": [
+      "team:sa"
+    ],
+    "dependencies": "ตรวจใน Sprint planning",
+    "acceptance_criteria": "ส่งมอบ Data Loading Priority พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "SA-08",
+    "title": "[SA-08] ตรวจความสอดคล้องโมดูล",
+    "owner": "เฟิร์ส",
+    "role": "System Analyst",
+    "labels": [
+      "team:sa"
+    ],
+    "dependencies": "ตรวจใน Sprint planning",
+    "acceptance_criteria": "ส่งมอบ ตรวจความสอดคล้องโมดูล พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "DE-01",
+    "title": "[DE-01] Sheets Schema",
+    "owner": "ลี",
+    "role": "Data Engineer",
+    "labels": [
+      "team:de"
+    ],
+    "dependencies": "SA-05 (ยืนยันร่วมกัน)",
+    "acceptance_criteria": "ส่งมอบ Sheets Schema พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "DE-02",
+    "title": "[DE-02] Database Initialization",
+    "owner": "ลี",
+    "role": "Data Engineer",
+    "labels": [
+      "team:de"
+    ],
+    "dependencies": "SA-05 (ยืนยันร่วมกัน)",
+    "acceptance_criteria": "ส่งมอบ Database Initialization พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "DE-03",
+    "title": "[DE-03] Data Dictionary",
+    "owner": "ลี",
+    "role": "Data Engineer",
+    "labels": [
+      "team:de"
+    ],
+    "dependencies": "SA-05 (ยืนยันร่วมกัน)",
+    "acceptance_criteria": "ส่งมอบ Data Dictionary พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "DE-04",
+    "title": "[DE-04] Data Access Layer",
+    "owner": "ลี",
+    "role": "Data Engineer",
+    "labels": [
+      "team:de"
+    ],
+    "dependencies": "SA-05 (ยืนยันร่วมกัน)",
+    "acceptance_criteria": "ส่งมอบ Data Access Layer พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "DE-05",
+    "title": "[DE-05] Index Management",
+    "owner": "ลี",
+    "role": "Data Engineer",
+    "labels": [
+      "team:de"
+    ],
+    "dependencies": "SA-05 (ยืนยันร่วมกัน)",
+    "acceptance_criteria": "ส่งมอบ Index Management พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "DE-06",
+    "title": "[DE-06] Cache Manager",
+    "owner": "ลี",
+    "role": "Data Engineer",
+    "labels": [
+      "team:de"
+    ],
+    "dependencies": "SA-05 (ยืนยันร่วมกัน)",
+    "acceptance_criteria": "ส่งมอบ Cache Manager พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "DE-07",
+    "title": "[DE-07] Excel Import",
+    "owner": "ลี",
+    "role": "Data Engineer",
+    "labels": [
+      "team:de"
+    ],
+    "dependencies": "SA-05 (ยืนยันร่วมกัน)",
+    "acceptance_criteria": "ส่งมอบ Excel Import พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "DE-08",
+    "title": "[DE-08] Job Queue/Batch",
+    "owner": "ลี",
+    "role": "Data Engineer",
+    "labels": [
+      "team:de"
+    ],
+    "dependencies": "SA-05 (ยืนยันร่วมกัน)",
+    "acceptance_criteria": "ส่งมอบ Job Queue/Batch พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "DE-09",
+    "title": "[DE-09] Archive/Retention",
+    "owner": "ลี",
+    "role": "Data Engineer",
+    "labels": [
+      "team:de"
+    ],
+    "dependencies": "SA-05 (ยืนยันร่วมกัน)",
+    "acceptance_criteria": "ส่งมอบ Archive/Retention พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "DE-10",
+    "title": "[DE-10] Database Performance",
+    "owner": "ลี",
+    "role": "Data Engineer",
+    "labels": [
+      "team:de"
+    ],
+    "dependencies": "SA-05 (ยืนยันร่วมกัน)",
+    "acceptance_criteria": "ส่งมอบ Database Performance พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "SEC-01",
+    "title": "[SEC-01] Google Authentication",
+    "owner": "ไอซ์",
+    "role": "Auth & Security",
+    "labels": [
+      "team:sec"
+    ],
+    "dependencies": "GH-01, SA-05",
+    "acceptance_criteria": "ส่งมอบ Google Authentication พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "SEC-02",
+    "title": "[SEC-02] RBAC",
+    "owner": "ไอซ์",
+    "role": "Auth & Security",
+    "labels": [
+      "team:sec"
+    ],
+    "dependencies": "GH-01, SA-05",
+    "acceptance_criteria": "ส่งมอบ RBAC พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "SEC-03",
+    "title": "[SEC-03] API Authorization",
+    "owner": "ไอซ์",
+    "role": "Auth & Security",
+    "labels": [
+      "team:sec"
+    ],
+    "dependencies": "GH-01, SA-05",
+    "acceptance_criteria": "ส่งมอบ API Authorization พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "SEC-04",
+    "title": "[SEC-04] File Security",
+    "owner": "ไอซ์",
+    "role": "Auth & Security",
+    "labels": [
+      "team:sec"
+    ],
+    "dependencies": "GH-01, SA-05",
+    "acceptance_criteria": "ส่งมอบ File Security พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "SEC-05",
+    "title": "[SEC-05] Audit Log",
+    "owner": "ไอซ์",
+    "role": "Auth & Security",
+    "labels": [
+      "team:sec"
+    ],
+    "dependencies": "GH-01, SA-05",
+    "acceptance_criteria": "ส่งมอบ Audit Log พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "SEC-06",
+    "title": "[SEC-06] Security Testing",
+    "owner": "ไอซ์",
+    "role": "Auth & Security",
+    "labels": [
+      "team:sec"
+    ],
+    "dependencies": "GH-01, SA-05",
+    "acceptance_criteria": "ส่งมอบ Security Testing พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "FS-01",
+    "title": "[FS-01] หน้าหลัก",
+    "owner": "ปาย",
+    "role": "Frontend Student",
+    "labels": [
+      "team:fs"
+    ],
+    "dependencies": "SA-06, UX-03, SEC-01",
+    "acceptance_criteria": "ส่งมอบ หน้าหลัก พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "FS-02",
+    "title": "[FS-02] ค้นหาหนังสือ",
+    "owner": "ปาย",
+    "role": "Frontend Student",
+    "labels": [
+      "team:fs"
+    ],
+    "dependencies": "SA-06, UX-03, SEC-01",
+    "acceptance_criteria": "ส่งมอบ ค้นหาหนังสือ พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "FS-03",
+    "title": "[FS-03] รายละเอียด/จอง",
+    "owner": "ปาย",
+    "role": "Frontend Student",
+    "labels": [
+      "team:fs"
+    ],
+    "dependencies": "SA-06, UX-03, SEC-01",
+    "acceptance_criteria": "ส่งมอบ รายละเอียด/จอง พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "FS-04",
+    "title": "[FS-04] หนังสือของฉัน/Countdown",
+    "owner": "ปาย",
+    "role": "Frontend Student",
+    "labels": [
+      "team:fs"
+    ],
+    "dependencies": "SA-06, UX-03, SEC-01",
+    "acceptance_criteria": "ส่งมอบ หนังสือของฉัน/Countdown พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "FS-05",
+    "title": "[FS-05] บัตรสมาชิก/บัญชี",
+    "owner": "ปาย",
+    "role": "Frontend Student",
+    "labels": [
+      "team:fs"
+    ],
+    "dependencies": "SA-06, UX-03, SEC-01",
+    "acceptance_criteria": "ส่งมอบ บัตรสมาชิก/บัญชี พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "FS-06",
+    "title": "[FS-06] แจ้งเตือน/Responsive",
+    "owner": "ปาย",
+    "role": "Frontend Student",
+    "labels": [
+      "team:fs"
+    ],
+    "dependencies": "SA-06, UX-03, SEC-01",
+    "acceptance_criteria": "ส่งมอบ แจ้งเตือน/Responsive พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "FA-01",
+    "title": "[FA-01] Dashboard",
+    "owner": "ออนิว",
+    "role": "Frontend Admin",
+    "labels": [
+      "team:fa"
+    ],
+    "dependencies": "SA-06, UX-03, SEC-01",
+    "acceptance_criteria": "ส่งมอบ Dashboard พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "FA-02",
+    "title": "[FA-02] จัดการหนังสือ",
+    "owner": "ออนิว",
+    "role": "Frontend Admin",
+    "labels": [
+      "team:fa"
+    ],
+    "dependencies": "SA-06, UX-03, SEC-01",
+    "acceptance_criteria": "ส่งมอบ จัดการหนังสือ พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "FA-03",
+    "title": "[FA-03] สมาชิก/Import",
+    "owner": "ออนิว",
+    "role": "Frontend Admin",
+    "labels": [
+      "team:fa"
+    ],
+    "dependencies": "SA-06, UX-03, SEC-01",
+    "acceptance_criteria": "ส่งมอบ สมาชิก/Import พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "FA-04",
+    "title": "[FA-04] ยืมคืน/Kiosk",
+    "owner": "ออนิว",
+    "role": "Frontend Admin",
+    "labels": [
+      "team:fa"
+    ],
+    "dependencies": "SA-06, UX-03, SEC-01",
+    "acceptance_criteria": "ส่งมอบ ยืมคืน/Kiosk พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "FA-05",
+    "title": "[FA-05] File Manager/Storage",
+    "owner": "ออนิว",
+    "role": "Frontend Admin",
+    "labels": [
+      "team:fa"
+    ],
+    "dependencies": "SA-06, UX-03, SEC-01",
+    "acceptance_criteria": "ส่งมอบ File Manager/Storage พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "FA-06",
+    "title": "[FA-06] รายงาน/Settings",
+    "owner": "ออนิว",
+    "role": "Frontend Admin",
+    "labels": [
+      "team:fa"
+    ],
+    "dependencies": "SA-06, UX-03, SEC-01",
+    "acceptance_criteria": "ส่งมอบ รายงาน/Settings พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "BL-01",
+    "title": "[BL-01] Bibliography Service",
+    "owner": "เต",
+    "role": "Backend Library",
+    "labels": [
+      "team:bl"
+    ],
+    "dependencies": "DE-01, SA-06, SEC-03",
+    "acceptance_criteria": "ส่งมอบ Bibliography Service พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "BL-02",
+    "title": "[BL-02] Book Copy/Barcode",
+    "owner": "เต",
+    "role": "Backend Library",
+    "labels": [
+      "team:bl"
+    ],
+    "dependencies": "DE-01, SA-06, SEC-03",
+    "acceptance_criteria": "ส่งมอบ Book Copy/Barcode พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "BL-03",
+    "title": "[BL-03] Circulation",
+    "owner": "เต",
+    "role": "Backend Library",
+    "labels": [
+      "team:bl"
+    ],
+    "dependencies": "DE-01, SA-06, SEC-03",
+    "acceptance_criteria": "ส่งมอบ Circulation พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "BL-04",
+    "title": "[BL-04] Reservation/Renewal",
+    "owner": "เต",
+    "role": "Backend Library",
+    "labels": [
+      "team:bl"
+    ],
+    "dependencies": "DE-01, SA-06, SEC-03",
+    "acceptance_criteria": "ส่งมอบ Reservation/Renewal พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "BL-05",
+    "title": "[BL-05] Member/Account Status",
+    "owner": "เต",
+    "role": "Backend Library",
+    "labels": [
+      "team:bl"
+    ],
+    "dependencies": "DE-01, SA-06, SEC-03",
+    "acceptance_criteria": "ส่งมอบ Member/Account Status พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "BO-01",
+    "title": "[BO-01] Attendance",
+    "owner": "วิทย์",
+    "role": "Backend Operations",
+    "labels": [
+      "team:bo"
+    ],
+    "dependencies": "DE-01, SA-06, SEC-03",
+    "acceptance_criteria": "ส่งมอบ Attendance พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "BO-02",
+    "title": "[BO-02] Notifications",
+    "owner": "วิทย์",
+    "role": "Backend Operations",
+    "labels": [
+      "team:bo"
+    ],
+    "dependencies": "DE-01, SA-06, SEC-03",
+    "acceptance_criteria": "ส่งมอบ Notifications พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "BO-03",
+    "title": "[BO-03] File Management",
+    "owner": "วิทย์",
+    "role": "Backend Operations",
+    "labels": [
+      "team:bo"
+    ],
+    "dependencies": "DE-01, SA-06, SEC-03",
+    "acceptance_criteria": "ส่งมอบ File Management พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "BO-04",
+    "title": "[BO-04] Storage Policy",
+    "owner": "วิทย์",
+    "role": "Backend Operations",
+    "labels": [
+      "team:bo"
+    ],
+    "dependencies": "DE-01, SA-06, SEC-03",
+    "acceptance_criteria": "ส่งมอบ Storage Policy พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "BO-05",
+    "title": "[BO-05] Reports",
+    "owner": "วิทย์",
+    "role": "Backend Operations",
+    "labels": [
+      "team:bo"
+    ],
+    "dependencies": "DE-01, SA-06, SEC-03",
+    "acceptance_criteria": "ส่งมอบ Reports พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "BO-06",
+    "title": "[BO-06] Scheduler/Backup/Health",
+    "owner": "วิทย์",
+    "role": "Backend Operations",
+    "labels": [
+      "team:bo"
+    ],
+    "dependencies": "DE-01, SA-06, SEC-03",
+    "acceptance_criteria": "ส่งมอบ Scheduler/Backup/Health พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "UX-01",
+    "title": "[UX-01] User Journey",
+    "owner": "ใบตอง",
+    "role": "UX/UI",
+    "labels": [
+      "team:ux"
+    ],
+    "dependencies": "ตรวจใน Sprint planning",
+    "acceptance_criteria": "ส่งมอบ User Journey พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "UX-02",
+    "title": "[UX-02] Wireframe",
+    "owner": "ใบตอง",
+    "role": "UX/UI",
+    "labels": [
+      "team:ux"
+    ],
+    "dependencies": "ตรวจใน Sprint planning",
+    "acceptance_criteria": "ส่งมอบ Wireframe พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "UX-03",
+    "title": "[UX-03] Design System",
+    "owner": "ใบตอง",
+    "role": "UX/UI",
+    "labels": [
+      "team:ux"
+    ],
+    "dependencies": "ตรวจใน Sprint planning",
+    "acceptance_criteria": "ส่งมอบ Design System พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "UX-04",
+    "title": "[UX-04] Prototype",
+    "owner": "ใบตอง",
+    "role": "UX/UI",
+    "labels": [
+      "team:ux"
+    ],
+    "dependencies": "ตรวจใน Sprint planning",
+    "acceptance_criteria": "ส่งมอบ Prototype พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "UX-05",
+    "title": "[UX-05] Accessibility",
+    "owner": "ใบตอง",
+    "role": "UX/UI",
+    "labels": [
+      "team:ux"
+    ],
+    "dependencies": "ตรวจใน Sprint planning",
+    "acceptance_criteria": "ส่งมอบ Accessibility พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "DOC-01",
+    "title": "[DOC-01] README",
+    "owner": "นาน่า",
+    "role": "Technical Writer",
+    "labels": [
+      "team:doc"
+    ],
+    "dependencies": "ตรวจใน Sprint planning",
+    "acceptance_criteria": "ส่งมอบ README พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "DOC-02",
+    "title": "[DOC-02] API Documentation",
+    "owner": "นาน่า",
+    "role": "Technical Writer",
+    "labels": [
+      "team:doc"
+    ],
+    "dependencies": "ตรวจใน Sprint planning",
+    "acceptance_criteria": "ส่งมอบ API Documentation พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "DOC-03",
+    "title": "[DOC-03] Database Manual",
+    "owner": "นาน่า",
+    "role": "Technical Writer",
+    "labels": [
+      "team:doc"
+    ],
+    "dependencies": "ตรวจใน Sprint planning",
+    "acceptance_criteria": "ส่งมอบ Database Manual พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "DOC-04",
+    "title": "[DOC-04] Deployment Manual",
+    "owner": "นาน่า",
+    "role": "Technical Writer",
+    "labels": [
+      "team:doc"
+    ],
+    "dependencies": "ตรวจใน Sprint planning",
+    "acceptance_criteria": "ส่งมอบ Deployment Manual พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "DOC-05",
+    "title": "[DOC-05] User Manual",
+    "owner": "นาน่า",
+    "role": "Technical Writer",
+    "labels": [
+      "team:doc"
+    ],
+    "dependencies": "ตรวจใน Sprint planning",
+    "acceptance_criteria": "ส่งมอบ User Manual พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "DOC-06",
+    "title": "[DOC-06] Report/Release Notes",
+    "owner": "นาน่า",
+    "role": "Technical Writer",
+    "labels": [
+      "team:doc"
+    ],
+    "dependencies": "ตรวจใน Sprint planning",
+    "acceptance_criteria": "ส่งมอบ Report/Release Notes พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "QA-01",
+    "title": "[QA-01] Test Plan",
+    "owner": "ขวัญ",
+    "role": "QA Tester",
+    "labels": [
+      "team:qa"
+    ],
+    "dependencies": "ตรวจใน Sprint planning",
+    "acceptance_criteria": "ส่งมอบ Test Plan พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "QA-02",
+    "title": "[QA-02] Auth/Permissions",
+    "owner": "ขวัญ",
+    "role": "QA Tester",
+    "labels": [
+      "team:qa"
+    ],
+    "dependencies": "ตรวจใน Sprint planning",
+    "acceptance_criteria": "ส่งมอบ Auth/Permissions พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "QA-03",
+    "title": "[QA-03] Catalog/Import",
+    "owner": "ขวัญ",
+    "role": "QA Tester",
+    "labels": [
+      "team:qa"
+    ],
+    "dependencies": "ตรวจใน Sprint planning",
+    "acceptance_criteria": "ส่งมอบ Catalog/Import พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "QA-04",
+    "title": "[QA-04] Circulation/Concurrency",
+    "owner": "ขวัญ",
+    "role": "QA Tester",
+    "labels": [
+      "team:qa"
+    ],
+    "dependencies": "ตรวจใน Sprint planning",
+    "acceptance_criteria": "ส่งมอบ Circulation/Concurrency พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "QA-05",
+    "title": "[QA-05] Notifications/Attendance",
+    "owner": "ขวัญ",
+    "role": "QA Tester",
+    "labels": [
+      "team:qa"
+    ],
+    "dependencies": "ตรวจใน Sprint planning",
+    "acceptance_criteria": "ส่งมอบ Notifications/Attendance พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "QA-06",
+    "title": "[QA-06] Upload/Quota",
+    "owner": "ขวัญ",
+    "role": "QA Tester",
+    "labels": [
+      "team:qa"
+    ],
+    "dependencies": "ตรวจใน Sprint planning",
+    "acceptance_criteria": "ส่งมอบ Upload/Quota พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "QA-07",
+    "title": "[QA-07] Performance/Responsive",
+    "owner": "ขวัญ",
+    "role": "QA Tester",
+    "labels": [
+      "team:qa"
+    ],
+    "dependencies": "ตรวจใน Sprint planning",
+    "acceptance_criteria": "ส่งมอบ Performance/Responsive พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "QA-08",
+    "title": "[QA-08] Regression/UAT",
+    "owner": "ขวัญ",
+    "role": "QA Tester",
+    "labels": [
+      "team:qa"
+    ],
+    "dependencies": "ตรวจใน Sprint planning",
+    "acceptance_criteria": "ส่งมอบ Regression/UAT พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "SUP-01",
+    "title": "[SUP-01] อนุมัติขอบเขต",
+    "owner": "ครู",
+    "role": "Supervisor",
+    "labels": [
+      "team:sup"
+    ],
+    "dependencies": "ตรวจใน Sprint planning",
+    "acceptance_criteria": "ส่งมอบ อนุมัติขอบเขต พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "SUP-02",
+    "title": "[SUP-02] ตรวจมาตรฐาน",
+    "owner": "ครู",
+    "role": "Supervisor",
+    "labels": [
+      "team:sup"
+    ],
+    "dependencies": "ตรวจใน Sprint planning",
+    "acceptance_criteria": "ส่งมอบ ตรวจมาตรฐาน พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "SUP-03",
+    "title": "[SUP-03] กำกับข้อมูลและความปลอดภัย",
+    "owner": "ครู",
+    "role": "Supervisor",
+    "labels": [
+      "team:sup"
+    ],
+    "dependencies": "ตรวจใน Sprint planning",
+    "acceptance_criteria": "ส่งมอบ กำกับข้อมูลและความปลอดภัย พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  },
+  {
+    "id": "SUP-04",
+    "title": "[SUP-04] อนุมัติ Production",
+    "owner": "ครู",
+    "role": "Supervisor",
+    "labels": [
+      "team:sup"
+    ],
+    "dependencies": "ตรวจใน Sprint planning",
+    "acceptance_criteria": "ส่งมอบ อนุมัติ Production พร้อมหลักฐานตรวจรับตาม SRS/เอกสารโมดูล; reviewer ตรวจแล้ว; หากเป็นโค้ดมี test ปกติและผิดพลาด; ไม่ใช้ข้อมูลจริง"
+  }
+]

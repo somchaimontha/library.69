@@ -1,0 +1,2 @@
+copy_id,bib_id,accession_no,barcode,call_number,shelf_id,acquired_at,price,source,condition,status
+COPY-DEMO-001,BIB-DEMO-001,DEMO-001,000001,005.133,SHELF-DEMO,2026-12-01,300,บริจาค,GOOD,AVAILABLE

@@ -1,0 +1,7 @@
+# เปลี่ยน placeholder เป็น GitHub usernames จริงก่อน rename เป็น CODEOWNERS
+# /docs/ @USERNAME
+# /src/data/ @DATA_OWNER
+# /src/security/ @SECURITY_OWNER
+# /src/library/ @LIBRARY_OWNER
+# /src/operations/ @OPERATIONS_OWNER
+# /.github/ @GITHUB_MASTER
