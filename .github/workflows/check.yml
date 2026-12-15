@@ -1,0 +1,43 @@
+name: ตรวจโค้ด
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: ห้ามมีไฟล์ข้อมูลจริง
+        run: |
+          bad=$(git ls-files '*.xlsx' '*.xls' '*.csv' | grep -v '_FAKE' | grep -v '^spec/templates/' || true)
+          if [ -n "$bad" ]; then
+            echo "::error::พบไฟล์ข้อมูลที่ห้าม commit (ใช้ได้เฉพาะไฟล์ที่ชื่อมี _FAKE):"
+            echo "$bad"
+            exit 1
+          fi
+
+      - name: ตรวจ syntax ของ JavaScript และ Apps Script
+        run: |
+          fail=0
+          for f in js/*.js; do node --check "$f" || { echo "::error file=$f::syntax ผิด"; fail=1; }; done
+          for f in gas/*.gs; do cp "$f" /tmp/check.js; node --check /tmp/check.js || { echo "::error file=$f::syntax ผิด"; fail=1; }; done
+          exit $fail
+
+      - name: ตรวจว่าทุก action ใน Code.gs มีฟังก์ชันอยู่จริง
+        run: |
+          node -e '
+            const fs = require("fs");
+            const src = fs.readdirSync("gas").filter(f => f.endsWith(".gs")).map(f => fs.readFileSync("gas/" + f, "utf8")).join("\n");
+            const table = src.match(/function actions_\(\)[\s\S]*?\n\}/)[0];
+            const missing = [...table.matchAll(/fn:\s*([A-Za-z_]+)/g)].map(m => m[1]).filter(fn => !new RegExp("function " + fn + "\\s*\\(").test(src));
+            if (missing.length) { console.log("::error::ไม่พบฟังก์ชัน: " + missing.join(", ")); process.exit(1); }
+            console.log("ครบทุก action");
+          '

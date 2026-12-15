@@ -1,0 +1,127 @@
+<!doctype html>
+<!-- ส่วนกลาง · ผู้ดูแล: ครู, แชม · หน้าความคืบหน้าของทีม นับจากป้าย TODO(ชื่อ) ในโค้ดจริง -->
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ความคืบหน้าทีม · ระบบห้องสมุด</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="container stack">
+    <h1 class="page-title">ความคืบหน้าของทีม</h1>
+    <p class="help">นับจากป้าย <code>TODO(ชื่อ)</code> ที่ยังเหลืออยู่ในไฟล์บน branch main · ทำงานเสร็จแล้วให้ลบป้ายนั้นออกใน Pull Request · หน้านี้ไม่ต้องล็อกอิน</p>
+
+    <section class="stack">
+      <h2 class="card-title">งานที่เหลือรายคน</h2>
+      <div class="grid grid-4" id="people"></div>
+    </section>
+
+    <section class="stack">
+      <h2 class="card-title">โมดูลและผู้รับผิดชอบ</h2>
+      <div class="table-wrap">
+        <table class="table">
+          <thead><tr><th>โมดูล</th><th>เจ้าของหลัก</th><th>ทำคู่กับ</th><th>TODO ที่เหลือ</th><th>ไฟล์</th></tr></thead>
+          <tbody id="modules"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="stack">
+      <h2 class="card-title">หลังบ้าน (Apps Script)</h2>
+      <div id="backend"></div>
+    </section>
+
+    <section class="stack">
+      <h2 class="card-title">รายการ TODO ทั้งหมด</h2>
+      <div class="row" id="todo-filter"></div>
+      <div class="table-wrap">
+        <table class="table">
+          <thead><tr><th>ของ</th><th>ไฟล์</th><th>งาน</th></tr></thead>
+          <tbody id="todos"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/config.js"></script>
+  <script src="js/mock.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/team.js"></script>
+  <script>
+    const NAMES = Object.fromEntries(TEAM.map(t => [t.key, t.name]).concat([['teacher', 'ครู']]));
+    let todos = [];
+    let filter = 'all';
+
+    function repoLink(file, line) {
+      // บน GitHub Pages: https://<user>.github.io/<repo>/ → ลิงก์ไปยังไฟล์ใน repo
+      const m = location.hostname.match(/^([^.]+)\.github\.io$/);
+      const repo = location.pathname.split('/').filter(Boolean)[0];
+      if (!m || !repo) return null;
+      return `https://github.com/${m[1]}/${repo}/blob/main/${file}#L${line}`;
+    }
+
+    async function scan() {
+      const files = [...new Set(MODULES.flatMap(m => m.files))];
+      const found = [];
+      await Promise.all(files.map(async f => {
+        try {
+          const res = await fetch(f, { cache: 'no-store' });
+          if (!res.ok) return;
+          const text = await res.text();
+          text.split('\n').forEach((line, i) => {
+            const clean = line.replace(/<!--|-->/g, ' ').replace(/<[^>]+>/g, ' ');
+            clean.split(/(?=TODO\([a-z]+\))/).forEach(seg => {
+              const x = seg.match(/^TODO\(([a-z]+)\)\s*[:：]?\s*(.*)$/);
+              const body = x ? x[2].replace(/[\s·*/]+$/, '').trim() : '';
+              if (x && body) found.push({ who: x[1], file: f, line: i + 1, text: body });   // ป้ายที่ไม่มีข้อความ (เช่นในหัวไฟล์) ไม่นับ
+            });
+          });
+        } catch (e) { /* เปิดจากไฟล์ในเครื่องจะอ่านไม่ได้ ต้องเปิดผ่าน GitHub Pages หรือ Live Server */ }
+      }));
+      todos = found.sort((a, b) => a.who.localeCompare(b.who) || a.file.localeCompare(b.file) || a.line - b.line);
+      render();
+    }
+
+    function render() {
+      const count = k => todos.filter(t => t.who === k).length;
+      document.getElementById('people').innerHTML = TEAM.map(t => `
+        <div class="stat-card">
+          <div class="stat-value">${count(t.key)}</div>
+          <div class="stat-label">${escapeHtml(t.name)} · ${escapeHtml(t.role)}${t.github ? ' · @' + escapeHtml(t.github) : ''}</div>
+        </div>`).join('');
+      document.getElementById('modules').innerHTML = MODULES.map(m => {
+        const n = todos.filter(t => m.files.includes(t.file)).length;
+        return `<tr><td>${escapeHtml(m.name)}</td><td>${escapeHtml(NAMES[m.owner] || m.owner)}</td>
+          <td>${m.helpers.map(h => escapeHtml(NAMES[h] || h)).join(', ') || '-'}</td>
+          <td><span class="badge ${n ? 'badge-warn' : 'badge-ok'}">${n ? n + ' งาน' : 'ไม่มี'}</span></td>
+          <td>${m.files.map(escapeHtml).join('<br>')}</td></tr>`;
+      }).join('');
+      const keys = ['all', ...new Set(todos.map(t => t.who))];
+      document.getElementById('todo-filter').innerHTML = keys.map(k =>
+        `<button type="button" class="btn btn-sm ${filter === k ? '' : 'btn-secondary'}" data-k="${k}">${k === 'all' ? 'ทั้งหมด' : escapeHtml(NAMES[k] || k)} (${k === 'all' ? todos.length : count(k)})</button>`).join('');
+      document.getElementById('todos').innerHTML = todos.filter(t => filter === 'all' || t.who === filter).map(t => {
+        const link = repoLink(t.file, t.line);
+        const where = `${escapeHtml(t.file)}:${t.line}`;
+        return `<tr><td>${escapeHtml(NAMES[t.who] || t.who)}</td><td>${link ? `<a href="${link}" target="_blank" rel="noopener">${where}</a>` : where}</td><td style="white-space:normal">${escapeHtml(t.text)}</td></tr>`;
+      }).join('') || '<tr><td colspan="3" class="empty-state">ไม่พบ TODO (เปิดหน้านี้ผ่าน GitHub Pages)</td></tr>';
+    }
+
+    async function backend() {
+      const box = document.getElementById('backend');
+      if (CONFIG.USE_MOCK) { box.innerHTML = '<p class="help">ยังใช้โหมดจำลอง (ยังไม่ได้ใส่ API_URL ใน js/config.js) จึงตรวจหลังบ้านไม่ได้</p>'; return; }
+      try {
+        const list = await api('listActions');
+        box.innerHTML = `<div class="table-wrap"><table class="table"><thead><tr><th>action</th><th>ผู้รับผิดชอบ</th><th>สิทธิ์</th><th>สถานะ</th></tr></thead><tbody>${
+          list.map(a => `<tr><td><code>${escapeHtml(a.action)}</code></td><td>${escapeHtml(NAMES[a.owner] || a.owner)}</td><td>${escapeHtml((a.roles || ['ทุกคน']).join(', '))}</td>
+          <td><span class="badge ${a.implemented ? 'badge-ok' : 'badge-warn'}">${a.implemented ? 'มีโค้ดแล้ว' : 'ยังไม่ได้พัฒนา'}</span></td></tr>`).join('')}</tbody></table></div>`;
+      } catch (e) { box.innerHTML = `<p class="error-text">${escapeHtml(e.message)}</p>`; }
+    }
+
+    document.getElementById('todo-filter').addEventListener('click', e => { if (e.target.dataset.k) { filter = e.target.dataset.k; render(); } });
+    scan();
+    backend();
+  </script>
+</body>
+</html>

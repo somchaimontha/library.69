@@ -1,0 +1,73 @@
+<!doctype html>
+<!-- ผู้รับผิดชอบหลัก: ใบตอง · ใบงาน B2 · หน้ารวมตัวอย่างทุก class ใน css/style.css (ไม่ต้องล็อกอิน) -->
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Styleguide · ระบบห้องสมุด</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="container stack">
+    <h1 class="page-title">Styleguide</h1>
+    <p class="help">ทุกหน้าต้องใช้ชื่อ class จากหน้านี้ ถ้าต้องการ class ใหม่ ให้ใบตองเพิ่มใน css/style.css และหน้านี้ก่อน</p>
+
+    <section class="card stack">
+      <h2 class="card-title">ปุ่ม</h2>
+      <div class="row">
+        <button class="btn" type="button">ปุ่มหลัก</button>
+        <button class="btn btn-secondary" type="button">ปุ่มรอง</button>
+        <button class="btn btn-danger" type="button">ลบ</button>
+        <button class="btn btn-sm" type="button">ปุ่มเล็ก</button>
+        <button class="btn" type="button" disabled>ปิดอยู่</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2 class="card-title">ฟอร์ม</h2>
+      <div class="form-group"><label class="label" for="sg1">ชื่อเรื่อง</label><input class="input" id="sg1" value="คอมพิวเตอร์เบื้องต้น"><span class="help">คำอธิบายเพิ่มเติม</span></div>
+      <div class="form-group"><label class="label" for="sg2">จำนวนเล่ม</label><input class="input" id="sg2" value="0"><span class="error-text">จำนวนเล่มต้องมากกว่า 0</span></div>
+    </section>
+
+    <section class="stack">
+      <h2 class="card-title">ตัวเลขสรุป</h2>
+      <div class="grid grid-4">
+        <div class="stat-card"><div class="stat-value">120</div><div class="stat-label">หนังสือ</div></div>
+        <div class="stat-card"><div class="stat-value">18</div><div class="stat-label">ถูกยืมอยู่</div></div>
+        <div class="stat-card"><div class="stat-value">3</div><div class="stat-label">เกินกำหนด</div></div>
+        <div class="stat-card"><div class="stat-value">412</div><div class="stat-label">สมาชิก</div></div>
+      </div>
+    </section>
+
+    <section class="card stack">
+      <h2 class="card-title">สถานะ</h2>
+      <div class="row"><span class="badge badge-ok">ปกติ</span><span class="badge badge-warn">ใกล้ครบกำหนด</span><span class="badge badge-late">เกินกำหนด</span><span class="badge">อื่นๆ</span></div>
+    </section>
+
+    <section class="stack">
+      <h2 class="card-title">การ์ดหนังสือ</h2>
+      <div class="grid grid-4">
+        <article class="book-card"><img class="book-cover" src="img/no-cover.svg" alt=""><div class="book-title">ชื่อหนังสือตัวอย่าง</div><div class="book-meta">ผู้แต่ง · QA76 ก11</div><div class="book-meta"><span class="badge badge-ok">ว่าง 2 / 3 เล่ม</span></div></article>
+        <article class="book-card"><img class="book-cover" src="img/no-cover.svg" alt=""><div class="book-title">หนังสือที่ถูกยืมหมด</div><div class="book-meta">ผู้แต่ง · QA76 ข12</div><div class="book-meta"><span class="badge badge-late">ว่าง 0 / 1 เล่ม</span></div></article>
+      </div>
+    </section>
+
+    <section class="stack">
+      <h2 class="card-title">ตาราง</h2>
+      <div class="table-wrap"><table class="table"><thead><tr><th>ชื่อหนังสือ</th><th>กำหนดคืน</th><th>สถานะ</th></tr></thead>
+        <tbody><tr><td>คอมพิวเตอร์เบื้องต้น</td><td>17 พ.ย. 2569</td><td><span class="badge badge-ok">ปกติ</span></td></tr></tbody></table></div>
+    </section>
+
+    <section class="card stack">
+      <h2 class="card-title">แท็บ และว่างเปล่า</h2>
+      <div class="tabs"><button class="tab active" type="button">ยืมหนังสือ</button><button class="tab" type="button">คืนหนังสือ</button></div>
+      <p class="empty-state">ยังไม่มีหนังสือที่ยืมอยู่</p>
+      <div class="skeleton"></div>
+    </section>
+
+    <div class="todo-box">
+      <b>TODO(baitong)</b> เพิ่มตัวอย่าง modal แจ้งเตือน (toast) และสลิปพิมพ์ ให้ครบทุก class (prompt B2)
+    </div>
+  </main>
+</body>
+</html>

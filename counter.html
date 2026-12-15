@@ -1,0 +1,65 @@
+<!doctype html>
+<!-- ผู้รับผิดชอบหลัก: ปาย · ใบงาน A3 · API: เต (findMember, borrow, returnBook), วิทย์ (payFine) -->
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ยืม-คืน · ระบบห้องสมุด</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav id="nav" class="nav"></nav>
+  <main class="container stack">
+    <h1 class="page-title">เคาน์เตอร์ยืม-คืน</h1>
+
+    <div class="tabs" role="tablist">
+      <button class="tab active" type="button" role="tab" id="tab-borrow" aria-selected="true">ยืมหนังสือ</button>
+      <button class="tab" type="button" role="tab" id="tab-return" aria-selected="false">คืนหนังสือ</button>
+    </div>
+
+    <form id="member-form" class="row">
+      <label class="label" for="student_code">รหัสนักเรียน</label>
+      <input class="input" id="student_code" inputmode="numeric" autocomplete="off" placeholder="เช่น 0000000001">
+      <button class="btn btn-secondary" type="submit">ค้นหา</button>
+    </form>
+
+    <div id="member-card" class="card" hidden></div>
+
+    <!-- แท็บยืม -->
+    <section id="panel-borrow" class="stack" hidden>
+      <form id="book-form" class="row">
+        <label class="label" for="book_code">รหัสหนังสือ</label>
+        <input class="input" id="book_code" autocomplete="off" placeholder="ยิงบาร์โค้ด หรือพิมพ์ BK-000001">
+        <button class="btn btn-secondary" type="submit">เพิ่ม</button>
+      </form>
+      <div class="table-wrap">
+        <table class="table">
+          <thead><tr><th>รหัส</th><th>ชื่อหนังสือ</th><th></th></tr></thead>
+          <tbody id="cart"></tbody>
+        </table>
+      </div>
+      <div class="row"><button class="btn" type="button" id="borrow-btn" disabled>ยืนยันการยืม</button></div>
+    </section>
+
+    <!-- แท็บคืน -->
+    <section id="panel-return" class="stack" hidden>
+      <div class="table-wrap">
+        <table class="table">
+          <thead><tr><th>ชื่อหนังสือ</th><th>วันยืม</th><th>กำหนดคืน</th><th>สถานะ</th><th></th></tr></thead>
+          <tbody id="loan-rows"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <div class="todo-box">
+      <b>TODO(pai)</b> แท็บคืนหนังสือ: ปุ่มคืน ค่าปรับ และรับชำระ · พิมพ์ใบยืม · โฟกัสช่องถัดไปอัตโนมัติ (prompt A3)
+    </div>
+  </main>
+
+  <script src="js/config.js"></script>
+  <script src="js/mock.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/counter.js"></script>
+</body>
+</html>

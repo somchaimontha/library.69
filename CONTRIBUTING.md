@@ -1,19 +1,78 @@
-# คู่มือพัฒนาร่วมกัน
-GitHub private repository เป็น source of truth. main = production; develop = integration; feature/<issue>-<slug>; fix/<issue>-<slug>; docs/<issue>-<slug>. ไม่สร้าง branch รายคนค้างตลอดโครงการ.
+# วิธีทำงานร่วมกันใน repo นี้
 
-1. รับ Issue และตรวจ dependencies; sync develop
-2. `git switch develop` / `git pull --ff-only` / `git switch -c feature/42-book-search`
-3. พัฒนาใน DEV ของตนด้วยข้อมูลสมมติ; commit ขนาดเล็ก เช่น `feat(catalog): add pagination`
-4. ถ้าแก้ `docs/` ให้รัน `node scripts/build-master.mjs` แล้ว commit ไฟล์รวมด้วย; ตรวจ `node scripts/validate.mjs` และ tests ของโมดูล; ตรวจ diff ว่าไม่มี secrets/data
-5. Push branch แล้วเปิด PR เข้า develop อ้าง Issue; reviewer อย่างน้อย 1 คน (DB/security ต้องเจ้าของโมดูล)
-6. QA ตรวจ UAT; merge main ผ่าน release PR หลังครูอนุมัติ; tag vX.Y.Z
+## 1. หางานของตัวเอง
 
-เกอร์กำหนด branch rules, required CI, review และ CODEOWNERS หลังทราบ GitHub usernames จริง. ถ้าแผน GitHub ไม่รองรับ rules ให้ใช้ manual approval และจำกัดผู้ merge. ห้าม push/deploy production โดยตรง. แก้ conflict โดยประสานเจ้าของไฟล์ ไม่ overwrite งานเพื่อน. ไม่ใช้ไฟล์ Excel ข้อมูลจริงเป็น fixture. Definition of Done อยู่ใน SRS.
+- เปิด `status.html` บนเว็บของทีม กดชื่อตัวเอง จะเห็นทุก TODO พร้อมลิงก์ไปบรรทัดในไฟล์
+- หรือใน VS Code กด `Ctrl+Shift+F` ค้น `TODO(ชื่อป้าย)` เช่น `TODO(onew)`
+- งานแต่ละชิ้นมี Issue บนบอร์ดของแชม ให้กด **Assign yourself** ก่อนเริ่ม
 
-## ช่วงเปิดสิทธิ์ทุก branch (ชั่วคราว)
-ตอนนี้ยังไม่ตั้ง branch protection: ทุกคนที่มีสิทธิ์ Write push/แก้ได้ทุก branch เพื่อให้รับช่วงงานแทนกันได้เมื่อมีคนลา. กติกาที่ใช้แทน:
-- **ยังคงทำงานผ่าน branch + PR** เข้า develop; ไม่ push ตรงเข้า main และไม่ใช้ `git push --force` บน branch ของผู้อื่น.
-- **รับช่วงงาน**: แจ้ง PM (แชม) และเจ้าของงานใน Issue ก่อน; assign ตัวเองเพิ่มใน Issue; ทำต่อบน branch เดิมของเพื่อน (`git fetch` แล้ว `git switch <branch>`) โดยเพิ่ม commit ต่อท้าย ไม่เขียนทับประวัติ.
-- **ฝากงานก่อนลา**: push งานที่ค้างขึ้น branch (ใส่ `wip:` ในข้อความ commit ได้) และเขียนใน Issue ว่าทำถึงไหน เหลืออะไร ติดอะไร.
-- **Review แทนเจ้าของโมดูล**: ถ้าเจ้าของลา ให้สมาชิกอีกคนรีวิวแทน; งานฐานข้อมูล/ความปลอดภัยต้องให้ครูหรือ PM รีวิวร่วม.
-- เมื่อทีมพร้อม เกอร์ตั้ง branch protection สำหรับ main (ต้องผ่าน PR + CI) โดยยังเปิด develop/feature ให้ทุกคน และกำหนดผู้สำรองของแต่ละโมดูลใน CODEOWNERS.
+## 2. ทำงานส่วนของตัวเอง
+
+```bash
+git checkout main
+git pull                                  # เอาโค้ดล่าสุดก่อนเริ่มทุกครั้ง
+git checkout -b feature/onew-search-debounce
+# ... แก้โค้ด ทดสอบในเบราว์เซอร์ ...
+git add js/search.js
+git commit -m "feat(search): ค้นหาอัตโนมัติเมื่อพิมพ์ หน่วง 300 ms"
+git push -u origin feature/onew-search-debounce
+```
+
+แล้วเปิด Pull Request บน GitHub ใส่ `Closes #เลข Issue` ในคำอธิบาย
+
+**ชื่อ branch:** `feature/<ป้าย>-<เรื่อง>` · `fix/<ป้าย>-<เรื่อง>` · `docs/<ป้าย>-<เรื่อง>` · `help/<ป้ายเจ้าของ>-<เรื่อง>`
+
+**ข้อความ commit:** `ประเภท(ขอบเขต): สิ่งที่ทำเป็นภาษาไทย` · ประเภท = `feat` `fix` `docs` `style` `refactor` `test` `chore`
+
+**ทำเสร็จแล้ว** ให้ลบบรรทัด `TODO(ป้าย)` ที่ทำเสร็จออกใน PR เดียวกัน และลบกล่อง `todo-box` ในหน้า HTML เมื่อทำครบทุกข้อ
+
+## 3. ช่วยงานส่วนของเพื่อน
+
+ทุกคนแก้ไฟล์ของเพื่อนได้ เพียงทำตามลำดับนี้เพื่อไม่ให้ทำงานซ้ำกันหรือทับกัน
+
+1. **บอกก่อน**: คอมเมนต์ใน Issue ของงานนั้นว่าจะช่วยส่วนไหน แล้วรอเจ้าของตอบ
+   - Issue ที่ติดป้าย `help wanted` หยิบได้เลย ไม่ต้องรอ
+2. **แยก branch**: `help/<ป้ายเจ้าของ>-<เรื่อง>` เช่น `help/onew-pagination`
+3. **เปิด PR**: GitHub ขอให้เจ้าของไฟล์รีวิวให้อัตโนมัติ (จาก `.github/CODEOWNERS`) และต้องได้ approve จากเจ้าของ
+4. **ให้เครดิตกัน**: ถ้านั่งทำด้วยกัน ใส่บรรทัดท้าย commit
+   ```text
+   feat(counter): ปุ่มคืนหนังสือและแสดงค่าปรับ
+
+   Co-authored-by: ชื่อเพื่อน <อีเมลที่ใช้กับ GitHub>
+   ```
+   ทั้งสองคนจะขึ้นเป็นผู้ร่วมพัฒนา commit นั้น
+
+ถ้าเจ้าของงานไม่ตอบภายใน 1 คาบ ให้แจ้งแชมใน stand-up
+
+## 4. ไฟล์ส่วนกลาง
+
+`js/config.js` `js/api.js` `js/common.js` `js/mock.js` `gas/Code.gs` `gas/Db.gs` `gas/Setup.gs` `docs/api.md`
+
+ไฟล์เหล่านี้กระทบทุกคน แก้ได้เมื่อ
+1. เปิด Issue ป้าย `contract` อธิบายว่าจะเปลี่ยนอะไรและทำไม
+2. ครูหรือเฟิร์สตอบว่าเห็นด้วย
+3. แก้ `docs/api.md` ใน PR เดียวกัน (ถ้าเปลี่ยนรูปแบบ API)
+
+ข้อยกเว้น: ใน `js/mock.js` เพิ่มหรือปรับคำตอบของ action ตัวเองได้เลย และใน `gas/Code.gs` เพิ่ม action ใหม่ของตัวเองได้ 1 บรรทัด
+
+## 5. ก่อนขอรีวิว
+
+- [ ] ทดสอบแล้วทั้งในโหมดจำลอง และกับ Apps Script ชุด DEV (ถ้างานเกี่ยวกับหลังบ้าน)
+- [ ] ชื่อฟังก์ชัน ฟิลด์ และรหัส error ตรงกับ `docs/api.md`
+- [ ] ข้อความบนหน้าจอเป็นภาษาไทยทั้งหมด
+- [ ] ใช้ `escapeHtml()` ทุกครั้งก่อนใส่ข้อความจาก API ลง `innerHTML`
+- [ ] ไม่มีข้อมูลจริง รหัสผ่าน token หรือไฟล์ Excel ใน commit
+- [ ] เขียนบันทึกการเรียนรู้ใน `docs/learning-log/<ป้าย>.md`: จุดที่ AI ทำผิด 1 จุด และวิธีแก้
+
+## 6. เมื่อเกิด conflict
+
+```bash
+git checkout feature/ของฉัน
+git pull origin main          # ดึง main ล่าสุดมารวม
+# แก้ไฟล์ที่มี <<<<<<< ======= >>>>>>> ให้เหลือโค้ดที่ถูก
+git add .
+git commit
+git push
+```
+
+ไม่แน่ใจให้เรียกเกอร์ อย่าใช้ `git push --force`

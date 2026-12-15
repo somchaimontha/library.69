@@ -1,13 +1,14 @@
+# ห้ามมีข้อมูลนักเรียนจริงใน repo (ไฟล์จำลองต้องมีคำว่า _FAKE ในชื่อ)
+*.xlsx
+*.xls
+*.csv
+!samples/*_FAKE.xlsx
+
+# ไฟล์ของเครื่องและโปรแกรม
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
 node_modules/
-dist/
-.env
-.env.*
-!.env.example
 .clasp.json
 .clasprc.json
-credentials.json
-service-account*.json
-private-data/
-backups/
-student-imports/
-*.log

@@ -1,0 +1,52 @@
+<!doctype html>
+<!-- ผู้รับผิดชอบหลัก: ออนิว (หน้าจอ, ใบงาน O3) · ลี (js/importParser.js, ใบงาน L4) · API: ลี + ไอซ์ (importStudents) -->
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>นำเข้าข้อมูลนักเรียน · ระบบห้องสมุด</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav id="nav" class="nav"></nav>
+  <main class="container stack">
+    <h1 class="page-title">นำเข้าข้อมูลนักเรียนจากไฟล์ Excel</h1>
+    <p class="help">ใช้ไฟล์ที่ export จากระบบทะเบียนได้เลย ไม่ต้องแก้ไข ไฟล์ถูกอ่านในเครื่องนี้เท่านั้น ไม่ถูกอัปโหลดขึ้นที่ใด</p>
+
+    <div class="row">
+      <input class="input" id="file" type="file" accept=".xlsx,.xls" aria-label="เลือกไฟล์ Excel">
+    </div>
+
+    <div id="summary" class="grid grid-4" hidden>
+      <div class="stat-card"><div class="stat-value" id="s-total">0</div><div class="stat-label">ทั้งหมด</div></div>
+      <div class="stat-card"><div class="stat-value" id="s-valid">0</div><div class="stat-label">ผ่าน</div></div>
+      <div class="stat-card"><div class="stat-value" id="s-errors">0</div><div class="stat-label">มีปัญหา</div></div>
+      <div class="stat-card"><div class="stat-value" id="s-warnings">0</div><div class="stat-label">คำเตือน</div></div>
+    </div>
+
+    <div class="table-wrap" id="problem-wrap" hidden>
+      <table class="table">
+        <thead><tr><th>แถว</th><th>รหัสประจำตัว</th><th>ปัญหา</th></tr></thead>
+        <tbody id="problems"></tbody>
+      </table>
+    </div>
+
+    <div class="row"><button class="btn" type="button" id="import-btn" disabled>ยืนยันนำเข้า</button></div>
+    <p class="help" id="progress"></p>
+    <div id="result" class="card" hidden></div>
+
+    <div class="todo-box">
+      <b>TODO(lee)</b> js/importParser.js อ่านและตรวจไฟล์ (prompt L4) ·
+      <b>TODO(onew)</b> แถบความคืบหน้าและพิมพ์สลิปรหัสผ่าน 8 ใบต่อหน้า A4 (prompt O3)
+    </div>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/mock.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/importParser.js"></script>
+  <script src="js/import.js"></script>
+</body>
+</html>

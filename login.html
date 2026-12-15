@@ -1,0 +1,43 @@
+<!doctype html>
+<!-- ผู้รับผิดชอบหลัก: ปาย · ใบงาน A2 · API: ไอซ์ (login, changePassword) -->
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>เข้าสู่ระบบ · ระบบห้องสมุด</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="container container-narrow stack">
+    <div class="card stack">
+      <!-- TODO(pai): ใส่โลโก้วิทยาลัย (img/logo.png) ตามผังในแผนข้อ 9 -->
+      <h1 class="page-title">ระบบห้องสมุด<br><small class="help">วิทยาลัยการอาชีพแม่สะเรียง</small></h1>
+
+      <form id="login-form" novalidate>
+        <div class="form-group">
+          <label class="label" for="username">ชื่อผู้ใช้ (รหัสนักเรียน)</label>
+          <input class="input" id="username" autocomplete="username" autocapitalize="none" required>
+        </div>
+        <div class="form-group">
+          <label class="label" for="password">รหัสผ่าน</label>
+          <input class="input" id="password" type="password" autocomplete="current-password" required>
+        </div>
+        <p class="error-text" id="login-error" role="alert"></p>
+        <button class="btn btn-block" type="submit" id="login-btn">เข้าสู่ระบบ</button>
+      </form>
+      <p class="help">ลืมรหัสผ่าน ติดต่อบรรณารักษ์</p>
+      <p class="help" id="mock-hint" hidden>โหมดจำลอง: ใช้ test_admin, test_lib หรือ test_student · รหัสผ่าน test1234</p>
+    </div>
+
+    <div class="todo-box">
+      <b>TODO(pai)</b> modal บังคับเปลี่ยนรหัสผ่านเมื่อ must_change_password เป็น true (prompt A2) · ลบกล่องนี้เมื่อทำเสร็จ
+    </div>
+  </main>
+
+  <script src="js/config.js"></script>
+  <script src="js/mock.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/login.js"></script>
+</body>
+</html>

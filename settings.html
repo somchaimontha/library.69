@@ -1,0 +1,42 @@
+<!doctype html>
+<!-- ผู้รับผิดชอบหลัก: ออนิว · ใบงาน O4 · API: ไอซ์ (getSettings, saveSettings, resetPassword) -->
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ตั้งค่า · ระบบห้องสมุด</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav id="nav" class="nav"></nav>
+  <main class="container stack">
+    <h1 class="page-title">ตั้งค่าระบบ</h1>
+
+    <form class="card" id="settings-form" novalidate>
+      <h2 class="card-title">กติกาการยืม</h2>
+      <div class="form-group"><label class="label" for="LOAN_DAYS">จำนวนวันยืม</label><input class="input" id="LOAN_DAYS" type="number" min="1"></div>
+      <div class="form-group"><label class="label" for="MAX_BOOKS">ยืมได้สูงสุด (เล่ม)</label><input class="input" id="MAX_BOOKS" type="number" min="1"></div>
+      <div class="form-group"><label class="label" for="FINE_PER_DAY">ค่าปรับต่อวัน (บาท)</label><input class="input" id="FINE_PER_DAY" type="number" min="0"></div>
+      <div class="form-group"><label class="label" for="ALLOWED_STATUS">สถานะนักเรียนที่ยืมได้</label><input class="input" id="ALLOWED_STATUS"><span class="help">คั่นด้วยเครื่องหมาย , เช่น กำลังศึกษา</span></div>
+      <button class="btn" type="submit" id="save-btn">บันทึก</button>
+    </form>
+
+    <form class="card" id="reset-form">
+      <h2 class="card-title">รีเซ็ตรหัสผ่าน</h2>
+      <div class="form-group"><label class="label" for="reset-username">ชื่อผู้ใช้</label><input class="input" id="reset-username" autocomplete="off"></div>
+      <button class="btn btn-secondary" type="submit">รีเซ็ต</button>
+      <p class="help" id="reset-result"></p>
+    </form>
+
+    <div class="todo-box">
+      <b>TODO(onew)</b> ตรวจค่าเป็นจำนวนเต็มบวก · แสดงรหัสชั่วคราวในกล่องพร้อมปุ่มคัดลอก (prompt O4)
+    </div>
+  </main>
+
+  <script src="js/config.js"></script>
+  <script src="js/mock.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/settings.js"></script>
+</body>
+</html>

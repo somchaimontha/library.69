@@ -1,0 +1,38 @@
+<!doctype html>
+<!-- ผู้รับผิดชอบหลัก: ปาย · ใบงาน A4 · API: เต (myLoans) -->
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>รายการยืมของฉัน · ระบบห้องสมุด</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav id="nav" class="nav"></nav>
+  <main class="container stack">
+    <h1 class="page-title">รายการยืมของฉัน</h1>
+    <section class="stack">
+      <h2 class="card-title">กำลังยืม</h2>
+      <div id="current" class="stack"></div>
+    </section>
+    <section class="stack">
+      <h2 class="card-title">ประวัติการยืม</h2>
+      <div class="table-wrap">
+        <table class="table">
+          <thead><tr><th>ชื่อหนังสือ</th><th>วันยืม</th><th>วันคืน</th><th>ค่าปรับ</th></tr></thead>
+          <tbody id="history"></tbody>
+        </table>
+      </div>
+    </section>
+    <div class="todo-box">
+      <b>TODO(pai)</b> การ์ดพร้อมรูปปก · สีเขียว/แดงตามสถานะ · ออกแบบสำหรับมือถือก่อน (prompt A4)
+    </div>
+  </main>
+
+  <script src="js/config.js"></script>
+  <script src="js/mock.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/my-loans.js"></script>
+</body>
+</html>

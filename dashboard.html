@@ -1,0 +1,32 @@
+<!doctype html>
+<!-- ผู้รับผิดชอบหลัก: ใบตอง · ใบงาน B3 · API: วิทย์ (getDashboard) -->
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard · ระบบห้องสมุด</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav id="nav" class="nav"></nav>
+  <main class="container stack">
+    <h1 class="page-title">ภาพรวมห้องสมุด</h1>
+    <div class="grid grid-4" id="stats"></div>
+    <div class="grid grid-4">
+      <section class="card"><h2 class="card-title">การยืมรายวัน 30 วันล่าสุด</h2><div id="daily"></div></section>
+      <section class="card"><h2 class="card-title">การยืมแยกตามกลุ่มเรียน</h2><div id="by-class"></div></section>
+      <section class="card"><h2 class="card-title">หนังสือยอดนิยม</h2><ol id="top-books"></ol></section>
+    </div>
+    <p class="help" id="updated"></p>
+    <div class="todo-box">
+      <b>TODO(baitong)</b> กราฟเส้นรายวันและกราฟแท่งตามกลุ่มเรียนด้วย Chart.js · ปุ่มรีเฟรช (prompt B3)
+    </div>
+  </main>
+
+  <script src="js/config.js"></script>
+  <script src="js/mock.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

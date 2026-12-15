@@ -1,0 +1,70 @@
+<!doctype html>
+<!-- ผู้รับผิดชอบหลัก: ออนิว · ใบงาน O2 · API: ลี (saveBook, getBook, deactivateBook), วิทย์ (uploadCover) -->
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>จัดการหนังสือ · ระบบห้องสมุด</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav id="nav" class="nav"></nav>
+  <main class="container stack">
+    <div class="row">
+      <h1 class="page-title">จัดการหนังสือ</h1>
+      <button class="btn" type="button" id="add-btn">เพิ่มหนังสือ</button>
+    </div>
+
+    <form id="search-form" class="row" role="search">
+      <input class="input" id="q" type="search" placeholder="ค้นหาชื่อเรื่อง / ผู้แต่ง / ISBN" aria-label="คำค้นหา">
+      <button class="btn btn-secondary" type="submit">ค้นหา</button>
+    </form>
+
+    <div class="table-wrap">
+      <table class="table">
+        <thead><tr><th>รหัส</th><th>ชื่อเรื่อง</th><th>ผู้แต่ง</th><th>หมวดหมู่</th><th>เลขเรียก</th><th>ว่าง/ทั้งหมด</th><th></th></tr></thead>
+        <tbody id="book-rows"></tbody>
+      </table>
+    </div>
+
+    <div class="todo-box">
+      <b>TODO(onew)</b> ตรวจข้อมูลในฟอร์ม · ปีที่พิมพ์ พ.ศ. → ค.ศ. · ปุ่มปิดใช้งาน · ย่อรูปและอัปโหลดรูปปก (prompt O2)
+    </div>
+  </main>
+
+  <div class="modal-backdrop" id="book-modal" hidden>
+    <form class="modal" id="book-form" novalidate>
+      <div class="modal-header" id="modal-title">เพิ่มหนังสือ</div>
+      <div class="modal-body">
+        <input type="hidden" id="book_id">
+        <div class="form-group"><label class="label" for="title">ชื่อเรื่อง *</label><input class="input" id="title" required></div>
+        <div class="form-group"><label class="label" for="author">ผู้แต่ง</label><input class="input" id="author"></div>
+        <div class="form-group"><label class="label" for="isbn">ISBN</label><input class="input" id="isbn" inputmode="numeric"></div>
+        <div class="form-group"><label class="label" for="publisher">สำนักพิมพ์</label><input class="input" id="publisher"></div>
+        <div class="form-group"><label class="label" for="pub_year">ปีที่พิมพ์ (พ.ศ.)</label><input class="input" id="pub_year" inputmode="numeric"></div>
+        <div class="form-group"><label class="label" for="category_id">หมวดหมู่ *</label><select class="input" id="category_id"></select></div>
+        <div class="form-group"><label class="label" for="call_number">เลขเรียกหนังสือ</label><input class="input" id="call_number"></div>
+        <div class="form-group"><label class="label" for="shelf">ชั้นวาง</label><input class="input" id="shelf"></div>
+        <div class="form-group"><label class="label" for="total_copies">จำนวนเล่ม *</label><input class="input" id="total_copies" type="number" min="1" value="1"></div>
+        <div class="form-group">
+          <label class="label" for="cover">รูปปก</label>
+          <input class="input" id="cover" type="file" accept="image/jpeg,image/png">
+          <span class="help">ระบบจะย่อรูปให้อัตโนมัติ (ยังไม่ได้ทำ)</span>
+        </div>
+        <p class="error-text" id="form-error" role="alert"></p>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-secondary" type="button" id="cancel-btn">ยกเลิก</button>
+        <button class="btn" type="submit" id="save-btn">บันทึก</button>
+      </div>
+    </form>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/mock.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/cover.js"></script>
+  <script src="js/books.js"></script>
+</body>
+</html>

@@ -1,42 +1,72 @@
-# MSC Smart Library — ชุดส่งมอบการพัฒนา
-วิทยาลัยการอาชีพแม่สะเรียง จังหวัดแม่ฮ่องสอน
+# ระบบห้องสมุด วิทยาลัยการอาชีพแม่สะเรียง
 
-สถานะ: เอกสารข้อกำหนดและ starter kit สำหรับทีม 13 คน ไม่ใช่ระบบพร้อมใช้งานจริง
+โปรเจกต์ของรายวิชา **การพัฒนาระบบร่วมกันด้วยแพลตฟอร์ม** · ทั้งทีมพัฒนาระบบเดียวกันใน repo นี้
+ครูวางโครงไว้ให้แล้ว ระบบเปิดดูได้ทันทีด้วยข้อมูลจำลอง แต่ละคนเติมส่วนที่รับผิดชอบ และช่วยส่วนของเพื่อนได้
 
-## เริ่มต้น
-0. นักเรียนเริ่มที่ [คู่มือเริ่มต้นสำหรับนักเรียน](docs/STUDENT_GUIDE.md)
-1. อ่าน [ข้อกำหนดหลัก](docs/MASTER_SPECIFICATION.md) และ [แผนงานรายบุคคล](docs/WORK_BREAKDOWN.md)
-2. เกอร์สร้าง Private Repository และนำชุดนี้เข้า GitHub โดยตรวจสอบไฟล์ก่อน commit
-3. เฟิร์สและลีตกลง [ฐานข้อมูล](docs/DATABASE_SCHEMA.md) และ [API](docs/API_CONTRACT.md) ก่อนเริ่มเขียนระบบ
-4. ทุกคนอ่าน [CONTRIBUTING](CONTRIBUTING.md) และสร้าง Issue ตามรหัสงาน
-5. ใช้ข้อมูลสมมติใน DEV/UAT เท่านั้น; ครูอนุมัติก่อน Production
+```text
+ เบราว์เซอร์ (GitHub Pages)                 Google Apps Script                Google Sheets / Drive
++---------------------------+  POST JSON  +-------------------------+     +----------------------+
+| *.html + js/*.js          | ----------> | gas/Code.gs  (router)   | --> | Users  Students      |
+| js/api.js ── ถ้ายังไม่มี   |             |  ├ Auth.gs    ไอซ์       |     | Books  Categories    |
+|   API_URL ใช้ js/mock.js  | <---------- |  ├ Books.gs   ลี         |     | Transactions         |
+|   (ข้อมูลจำลองในเครื่อง)   |  {ok,data}  |  ├ Loans.gs   เต         |     | Settings  AuditLog   |
++---------------------------+             |  ├ Fines/Covers/Dashboard |     | ImportLog            |
+                                          |  │            วิทย์       |     | (Drive: รูปปก)        |
+                                          |  └ Db.gs / Setup.gs ส่วนกลาง|   +----------------------+
+                                          +-------------------------+
+```
 
-## เอกสาร
-| ไฟล์ | เนื้อหา |
-|---|---|
-| [MASTER_SPECIFICATION](docs/MASTER_SPECIFICATION.md) | ขอบเขต เมนู กฎธุรกิจ เกณฑ์ตรวจรับ |
-| [SYSTEM_ARCHITECTURE](docs/SYSTEM_ARCHITECTURE.md) | สถาปัตยกรรมและลำดับโหลด |
-| [DATABASE_SCHEMA](docs/DATABASE_SCHEMA.md) | ตาราง คีย์ ความสัมพันธ์ |
-| [API_CONTRACT](docs/API_CONTRACT.md) | สัญญาระหว่าง frontend/backend |
-| [PERFORMANCE_STANDARD](docs/PERFORMANCE_STANDARD.md) | Cache, index, queue, SLO |
-| [FILE_STORAGE_POLICY](docs/FILE_STORAGE_POLICY.md) | ไฟล์แนบและโควตา |
-| [SECURITY_POLICY](docs/SECURITY_POLICY.md) | สิทธิ์และข้อมูลส่วนบุคคล |
-| [ADMIN_SECURITY](docs/ADMIN_SECURITY.md) | การจัดการสิทธิ์และปรับค่าผ่าน browser |
-| [DESIGN_SYSTEM](docs/DESIGN_SYSTEM.md) | UI/UX และ accessibility |
-| [DEPLOYMENT](docs/DEPLOYMENT.md) | clasp, DEV/UAT/PROD |
-| [TEST_PLAN](docs/TEST_PLAN.md) | เกณฑ์ทดสอบ |
-| [PROJECT_ROADMAP](docs/PROJECT_ROADMAP.md) | แผน 8 Sprint |
-| [WORK_BREAKDOWN](docs/WORK_BREAKDOWN.md) | งานรายบุคคล 87 งาน |
-| [STUDENT_GUIDE](docs/STUDENT_GUIDE.md) | คู่มือเริ่มต้นนักเรียน: GitHub + VS Code |
-| [USER_MANUAL](docs/USER_MANUAL.md) | ร่างคู่มือผู้ใช้ |
+## เริ่มใช้ใน 1 นาที
 
-## ไฟล์ประกอบ
-- `config/defaults.json`: ค่าตั้งต้นที่เสนอ ไม่ใช่ระเบียบวิทยาลัย
-- `templates/`: แม่แบบ CSV และ Excel ที่จัดทำก่อนหน้านี้ (ให้ลีตรวจหัวคอลัมน์ก่อนนำเข้า)
-- `examples/`: ต้นแบบ HTML จากการออกแบบก่อนหน้า ใช้ข้อมูลสมมติเท่านั้น ไม่ใช่แอปที่เชื่อมฐานข้อมูล
-- `issues.json`: backlog สำหรับสร้าง Issues โดยไม่ต้องกรอกใหม่
-- `.github/`: แบบฟอร์ม Issue/PR และ CI ตรวจโครงสร้างเอกสาร/JSON
+1. เปิดเว็บของทีม: `https://<ชื่อบัญชี>.github.io/<ชื่อ repo>/login.html`
+2. ล็อกอินด้วยบัญชีจำลอง `test_admin` · `test_lib` · `test_student` รหัสผ่าน `test1234`
+3. ทุกหน้ามีกล่องเส้นประสีส้ม **TODO** บอกว่ายังเหลืองานอะไร และเป็นของใคร
+4. ดูงานที่เหลือของทุกคนที่ `status.html`
 
-**แก้เอกสารที่ `docs/` เท่านั้น** แล้วรัน `node scripts/build-master.mjs` เพื่อสร้าง `MSC_Master_Development_Specification.md` ใหม่ (ห้ามแก้ไฟล์รวมด้วยมือ; CI จะ fail ถ้าไม่ตรงกัน). เอกสารใหม่ใน `docs/` ต้องเพิ่มชื่อใน `SECTIONS` ของสคริปต์ด้วย
+## ใครทำอะไร
 
-ตรวจชุดไฟล์ด้วย `node scripts/validate.mjs` (Node.js 20+). ไม่มี credentials หรือฐานข้อมูลจริงในชุดนี้
+ชื่อในวงเล็บคือ "ชื่อป้าย" ที่ใช้ใน `TODO(ชื่อป้าย)` และในชื่อ branch
+
+| โมดูล | ไฟล์ | เจ้าของหลัก | ทำคู่กับ |
+| --- | --- | --- | --- |
+| ส่วนกลางหน้าเว็บ | `js/config.js` `js/api.js` `js/mock.js` `js/common.js` | ครู | ปาย, เต |
+| ส่วนกลางหลังบ้าน | `gas/Code.gs` `gas/Db.gs` `gas/Setup.gs` | ครู | เต, ลี |
+| ล็อกอินและสิทธิ์ | `gas/Auth.gs` | ไอซ์ (ice) | ปาย |
+| หน้าเข้าสู่ระบบ | `login.html` `js/login.js` | ปาย (pai) | ไอซ์ |
+| คลังหนังสือ (GAS) | `gas/Books.gs` | ลี (lee) | ออนิว |
+| ค้นหาและจัดการหนังสือ | `index.html` `books.html` `js/search.js` `js/books.js` `js/cover.js` | ออนิว (onew) | ลี, วิทย์ |
+| นำเข้าข้อมูลนักเรียน | `js/importParser.js` `gas/Import.gs` | ลี (lee) | ไอซ์, ออนิว |
+| หน้านำเข้าและตั้งค่า | `import.html` `settings.html` `js/import.js` `js/settings.js` | ออนิว (onew) | ลี, ไอซ์ |
+| ยืม-คืน (GAS) | `gas/Loans.gs` | เต (te) | เฟิร์ส, วิทย์ |
+| เคาน์เตอร์และรายการของฉัน | `counter.html` `my-loans.html` `js/counter.js` `js/my-loans.js` | ปาย (pai) | เต |
+| ค่าปรับ รูปปก Dashboard (GAS) | `gas/Fines.gs` `gas/Covers.gs` `gas/Dashboard.gs` | วิทย์ (wit) | เต, ใบตอง |
+| หน้าตาและ Dashboard | `css/style.css` `styleguide.html` `dashboard.html` `js/dashboard.js` | ใบตอง (baitong) | วิทย์ |
+| วิเคราะห์ระบบและกติกา | `docs/rules.md` `docs/data-dictionary.md` | เฟิร์ส (first) | ขวัญ |
+| เอกสาร | `docs/api.md` `docs/manual.md` | นาน่า (nana) | ทุกคน |
+| การทดสอบ | `docs/test-cases.md` | ขวัญ (kwan) | เฟิร์ส |
+| บริหารโครงการ | `docs/project.md` บอร์ด Issue | แชม (cham) | – |
+| GitHub และการ deploy | `README.md` `CONTRIBUTING.md` `.github/` | เกอร์ (ger) | – |
+
+ทีมมีคนน้อยกว่านี้ได้ ให้คนหนึ่งรับหลายป้าย แล้วแก้ `js/team.js` และ `.github/CODEOWNERS` ให้ตรง
+
+## กติกาสั้นๆ
+
+- **ทำส่วนของตัวเองให้เสร็จก่อน แล้วช่วยส่วนอื่นได้** ทุกไฟล์แก้ได้ทุกคนผ่าน Pull Request · GitHub จะขอให้เจ้าของไฟล์รีวิวอัตโนมัติ
+- ห้าม push เข้า `main` ตรง · 1 Issue = 1 branch = 1 Pull Request
+- ไฟล์ **ส่วนกลาง** แก้ได้เมื่อเปิด Issue ป้าย `contract` และครูหรือเฟิร์สเห็นด้วยแล้ว
+- รูปแบบ API ทุกตัวอยู่ใน `docs/api.md` ฝั่งหน้าเว็บและฝั่ง GAS ต้องตรงกันทุกตัวอักษร
+- **ห้ามมีข้อมูลนักเรียนจริง รหัสผ่าน หรือ token ใน repo นี้** (repo เป็น public และเว็บเปิดให้ทุกคนอ่านไฟล์ได้)
+
+ขั้นตอนละเอียดอยู่ใน [CONTRIBUTING.md](CONTRIBUTING.md) · ครูตั้งค่าครั้งแรกตาม [docs/teacher-setup.md](docs/teacher-setup.md)
+
+เอกสารข้อกำหนดชุดเดิม (MSC Smart Library: สเปก ฐานข้อมูล แผนงาน) ย้ายไปไว้ที่ [spec/](spec/README.md) ใช้อ้างอิงได้ แต่โค้ดและกติกาที่ใช้จริงคือไฟล์ที่รากของ repo นี้
+
+## โหมดการทำงาน
+
+| โหมด | เมื่อไร | ข้อมูลอยู่ที่ |
+| --- | --- | --- |
+| จำลอง | `API_URL` ใน `js/config.js` ยังว่าง หรือเติม `?mock=1` ท้าย URL | `js/mock.js` ในเบราว์เซอร์ (ปิดแท็บแล้วเริ่มใหม่) |
+| DEV | ใส่ URL ของ Apps Script ชุด DEV แล้ว | Google Sheet `library-DEV` ข้อมูลปลอม |
+| PROD | สัปดาห์ที่ 8 เปลี่ยน `ENV` เป็น `PROD` | Google Sheet ข้อมูลจริง (ครูเป็นผู้ดูแล) |
+
+ระหว่างที่ `Auth.gs` ยังไม่เสร็จ หลังบ้านใช้ "ล็อกอินชั่วคราว" ด้วยบัญชี test_ ชุดเดียวกัน และปิดเองอัตโนมัติในชุด PROD

@@ -1,0 +1,87 @@
+# เจ้าของไฟล์: เมื่อใครเปิด Pull Request ที่แก้ไฟล์เหล่านี้ GitHub จะขอให้เจ้าของรีวิวอัตโนมัติ
+# ทุกคนยังแก้ไฟล์ของเพื่อนได้ แต่ต้องผ่านการ approve จากเจ้าของ (เมื่อเปิด "Require review from Code Owners")
+#
+# วิธีกรอก (ครู):
+#   1. แทน @ใส่ชื่อ-xxx ด้วยชื่อผู้ใช้ GitHub จริง เช่น @leenannapatj05-lgtm
+#   2. ลบ # หน้าบรรทัดที่กรอกแล้ว
+#   3. ใส่หลายคนในบรรทัดเดียวได้ เช่น @คนที่1 @คนที่2 (คนใดคนหนึ่ง approve ก็พอ)
+#   4. เจ้าของต้องรับคำเชิญเข้า repo แล้ว (สิทธิ์ Write) ไม่อย่างนั้นบรรทัดนั้นจะไม่มีผล
+# บรรทัดที่อยู่ล่างกว่าชนะบรรทัดบน
+#
+# TODO(ger): กรอกชื่อผู้ใช้ GitHub ของทุกคนร่วมกับครู แล้วตรวจว่าไม่มีคำเตือนสีเหลืองบนหน้าไฟล์นี้
+
+# ครูเป็นเจ้าของทุกไฟล์ที่ไม่ได้ระบุไว้ด้านล่าง
+# *                         @ใส่ชื่อ-ครู
+
+# ส่วนกลาง
+# /js/config.js             @ใส่ชื่อ-ครู @ใส่ชื่อ-ger
+# /js/api.js                @ใส่ชื่อ-ครู @ใส่ชื่อ-te
+# /js/common.js             @ใส่ชื่อ-ครู @ใส่ชื่อ-pai
+# /gas/Code.gs              @ใส่ชื่อ-ครู @ใส่ชื่อ-te
+# /gas/Db.gs                @ใส่ชื่อ-ครู @ใส่ชื่อ-lee
+# /gas/Setup.gs             @ใส่ชื่อ-ครู @ใส่ชื่อ-lee
+# /docs/api.md              @ใส่ชื่อ-ครู @ใส่ชื่อ-first @ใส่ชื่อ-nana
+
+# ไอซ์
+# /gas/Auth.gs              @ใส่ชื่อ-ice
+
+# ปาย
+# /login.html               @ใส่ชื่อ-pai
+# /js/login.js              @ใส่ชื่อ-pai
+# /counter.html             @ใส่ชื่อ-pai
+# /js/counter.js            @ใส่ชื่อ-pai
+# /my-loans.html            @ใส่ชื่อ-pai
+# /js/my-loans.js           @ใส่ชื่อ-pai
+
+# ลี
+# /gas/Books.gs             @ใส่ชื่อ-lee
+# /gas/Import.gs            @ใส่ชื่อ-lee
+# /js/importParser.js       @ใส่ชื่อ-lee
+# /samples/                 @ใส่ชื่อ-lee
+
+# ออนิว
+# /index.html               @ใส่ชื่อ-onew
+# /js/search.js             @ใส่ชื่อ-onew
+# /books.html               @ใส่ชื่อ-onew
+# /js/books.js              @ใส่ชื่อ-onew
+# /js/cover.js              @ใส่ชื่อ-onew
+# /import.html              @ใส่ชื่อ-onew
+# /js/import.js             @ใส่ชื่อ-onew
+# /settings.html            @ใส่ชื่อ-onew
+# /js/settings.js           @ใส่ชื่อ-onew
+
+# เต
+# /gas/Loans.gs             @ใส่ชื่อ-te
+
+# วิทย์
+# /gas/Fines.gs             @ใส่ชื่อ-wit
+# /gas/Covers.gs            @ใส่ชื่อ-wit
+# /gas/Dashboard.gs         @ใส่ชื่อ-wit
+
+# ใบตอง
+# /css/                     @ใส่ชื่อ-baitong
+# /img/                     @ใส่ชื่อ-baitong
+# /styleguide.html          @ใส่ชื่อ-baitong
+# /dashboard.html           @ใส่ชื่อ-baitong
+# /js/dashboard.js          @ใส่ชื่อ-baitong
+
+# เฟิร์ส
+# /docs/rules.md            @ใส่ชื่อ-first
+# /docs/data-dictionary.md  @ใส่ชื่อ-first @ใส่ชื่อ-lee
+
+# นาน่า
+# /docs/manual.md           @ใส่ชื่อ-nana
+
+# ขวัญ
+# /docs/test-cases.md       @ใส่ชื่อ-kwan
+
+# แชม
+# /docs/project.md          @ใส่ชื่อ-cham
+
+# เกอร์
+# /.github/                 @ใส่ชื่อ-ger @ใส่ชื่อ-ครู
+# /README.md                @ใส่ชื่อ-ger
+# /CONTRIBUTING.md          @ใส่ชื่อ-ger
+
+# บันทึกการเรียนรู้: แต่ละคนแก้ของตัวเองได้ ครูรีวิว
+# /docs/learning-log/       @ใส่ชื่อ-ครู
