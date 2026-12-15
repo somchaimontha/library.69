@@ -57,7 +57,7 @@
 - รูปแบบ API ทุกตัวอยู่ใน `docs/api.md` ฝั่งหน้าเว็บและฝั่ง GAS ต้องตรงกันทุกตัวอักษร
 - **ห้ามมีข้อมูลนักเรียนจริง รหัสผ่าน หรือ token ใน repo นี้** (repo เป็น public และเว็บเปิดให้ทุกคนอ่านไฟล์ได้)
 
-ขั้นตอนละเอียดอยู่ใน [CONTRIBUTING.md](CONTRIBUTING.md) · ครูตั้งค่าครั้งแรกตาม [docs/teacher-setup.md](docs/teacher-setup.md)
+นักเรียนเริ่มที่ [docs/student-setup.md](docs/student-setup.md) (ติดตั้ง VS Code, Git, clone) · ขั้นตอนละเอียดอยู่ใน [CONTRIBUTING.md](CONTRIBUTING.md) · ครูตั้งค่าครั้งแรกตาม [docs/teacher-setup.md](docs/teacher-setup.md)
 
 เอกสารข้อกำหนดชุดเดิม (MSC Smart Library: สเปก ฐานข้อมูล แผนงาน) ย้ายไปไว้ที่ [spec/](spec/README.md) ใช้อ้างอิงได้ แต่โค้ดและกติกาที่ใช้จริงคือไฟล์ที่รากของ repo นี้
 
