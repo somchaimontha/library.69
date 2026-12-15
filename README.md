@@ -35,19 +35,21 @@
 | หน้าเข้าสู่ระบบ | `login.html` `js/login.js` | ปาย (pai) | ไอซ์ |
 | คลังหนังสือ (GAS) | `gas/Books.gs` | ลี (lee) | ออนิว |
 | ค้นหาและจัดการหนังสือ | `index.html` `books.html` `js/search.js` `js/books.js` `js/cover.js` | ออนิว (onew) | ลี, วิทย์ |
-| นำเข้าข้อมูลนักเรียน | `js/importParser.js` `gas/Import.gs` | ลี (lee) | ไอซ์, ออนิว |
-| หน้านำเข้าและตั้งค่า | `import.html` `settings.html` `js/import.js` `js/settings.js` | ออนิว (onew) | ลี, ไอซ์ |
+| นำเข้าข้อมูลนักเรียน | `js/importParser.js` `gas/Import.gs` | ลี (lee) | ไอซ์, ใบตอง |
+| หน้านำเข้าและตั้งค่า | `import.html` `settings.html` `js/import.js` `js/settings.js` | ใบตอง (baitong) | ลี, ไอซ์ |
 | ยืม-คืน (GAS) | `gas/Loans.gs` | เต (te) | เฟิร์ส, วิทย์ |
 | เคาน์เตอร์และรายการของฉัน | `counter.html` `my-loans.html` `js/counter.js` `js/my-loans.js` | ปาย (pai) | เต |
 | ค่าปรับ รูปปก Dashboard (GAS) | `gas/Fines.gs` `gas/Covers.gs` `gas/Dashboard.gs` | วิทย์ (wit) | เต, ใบตอง |
 | หน้าตาและ Dashboard | `css/style.css` `styleguide.html` `dashboard.html` `js/dashboard.js` | ใบตอง (baitong) | วิทย์ |
-| วิเคราะห์ระบบและกติกา | `docs/rules.md` `docs/data-dictionary.md` | เฟิร์ส (first) | ขวัญ |
+| วิเคราะห์ระบบและกติกา | `docs/rules.md` `docs/data-dictionary.md` | เฟิร์ส (first) | เต |
 | เอกสาร | `docs/api.md` `docs/manual.md` | นาน่า (nana) | ทุกคน |
-| การทดสอบ | `docs/test-cases.md` | ขวัญ (kwan) | เฟิร์ส |
+| การทดสอบ | `docs/test-cases.md` | ขวัญ (kwan) | นาน่า |
 | บริหารโครงการ | `docs/project.md` บอร์ด Issue | แชม (cham) | – |
 | GitHub และการ deploy | `README.md` `CONTRIBUTING.md` `.github/` | เกอร์ (ger) | – |
 
 ทีมมีคนน้อยกว่านี้ได้ ให้คนหนึ่งรับหลายป้าย แล้วแก้ `js/team.js` และ `.github/CODEOWNERS` ให้ตรง
+
+**ทีมปีนี้ 10 คน:** แชมกับเกอร์เป็นคนเดียวกัน (บริหารโครงการ + GitHub) และเฟิร์สกับขวัญเป็นคนเดียวกัน (วิเคราะห์ระบบ + ทดสอบ) ป้าย TODO ยังแยกกันเหมือนเดิม · แผนรายสัปดาห์อยู่ใน [docs/project.md](docs/project.md)
 
 ## กติกาสั้นๆ
 

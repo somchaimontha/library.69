@@ -1,9 +1,9 @@
 /**
  * ไฟล์: js/import.js
- * ผู้รับผิดชอบหลัก: ออนิว · ใบงาน O3 · สัปดาห์ 4
+ * ผู้รับผิดชอบหลัก: ใบตอง · ใบงาน O3 · สัปดาห์ 4
  * ใช้ parseStudentFile() จาก js/importParser.js (ลี) · API: importStudents (ลี + ไอซ์)
  *
- * สถานะ: เลือกไฟล์ แสดงสรุป และนำเข้าทีละ 200 แถวได้แล้ว ส่วนที่ยังต้องทำมีป้าย TODO(onew)
+ * สถานะ: เลือกไฟล์ แสดงสรุป และนำเข้าทีละ 200 แถวได้แล้ว ส่วนที่ยังต้องทำมีป้าย TODO(baitong)
  * กติกา: ห้ามแสดงตารางรายชื่อนักเรียนทั้งหมด แสดงเฉพาะแถวที่มีปัญหา
  */
 
@@ -54,7 +54,7 @@ document.getElementById('import-btn').addEventListener('click', async () => {
   setBusy(btn, true, 'กำลังนำเข้า…');
   try {
     for (let i = 0; i < rows.length; i += BATCH) {
-      // TODO(onew): เปลี่ยนเป็นแถบความคืบหน้า (progress bar) แทนข้อความ
+      // TODO(baitong): เปลี่ยนเป็นแถบความคืบหน้า (progress bar) แทนข้อความ
       document.getElementById('progress').textContent = `กำลังนำเข้า ${Math.min(i + BATCH, rows.length)} / ${rows.length}`;
       const r = await api('importStudents', { batch_id, file_name: fileName, rows: rows.slice(i, i + BATCH), is_last: i + BATCH >= rows.length });
       total.added += r.added; total.updated += r.updated; total.skipped += r.skipped;
@@ -64,7 +64,7 @@ document.getElementById('import-btn').addEventListener('click', async () => {
     res.hidden = false;
     res.innerHTML = `<div class="card-title">นำเข้าเสร็จแล้ว</div>
       <p>เพิ่มใหม่ ${total.added} · อัปเดต ${total.updated} · ข้าม ${total.skipped} · สร้างบัญชีใหม่ ${total.new_users.length} บัญชี</p>`;
-    // TODO(onew): ถ้ามี new_users ให้มีปุ่ม "พิมพ์สลิปรหัสผ่าน" 8 ใบต่อหน้า A4 เรียงตามกลุ่มเรียน (class .slip ใน style.css)
+    // TODO(baitong): ถ้ามี new_users ให้มีปุ่ม "พิมพ์สลิปรหัสผ่าน" 8 ใบต่อหน้า A4 เรียงตามกลุ่มเรียน (class .slip ใน style.css)
     //             แล้วล้างข้อมูลรหัสผ่านออกจากหน่วยความจำเมื่อออกจากหน้า
     parsed = null;
     document.getElementById('file').value = '';

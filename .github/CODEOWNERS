@@ -7,6 +7,7 @@
 #   3. ใส่หลายคนในบรรทัดเดียวได้ เช่น @คนที่1 @คนที่2 (คนใดคนหนึ่ง approve ก็พอ)
 #   4. เจ้าของต้องรับคำเชิญเข้า repo แล้ว (สิทธิ์ Write) ไม่อย่างนั้นบรรทัดนั้นจะไม่มีผล
 # บรรทัดที่อยู่ล่างกว่าชนะบรรทัดบน
+# ทีมปีนี้ 10 คน: แชม+เกอร์ คนเดียวกัน · เฟิร์ส+ขวัญ คนเดียวกัน (ใส่ชื่อ GitHub เดียวกันในทั้งสองป้าย)
 #
 # TODO(ger): กรอกชื่อผู้ใช้ GitHub ของทุกคนร่วมกับครู แล้วตรวจว่าไม่มีคำเตือนสีเหลืองบนหน้าไฟล์นี้
 
@@ -45,10 +46,6 @@
 # /books.html               @ใส่ชื่อ-onew
 # /js/books.js              @ใส่ชื่อ-onew
 # /js/cover.js              @ใส่ชื่อ-onew
-# /import.html              @ใส่ชื่อ-onew
-# /js/import.js             @ใส่ชื่อ-onew
-# /settings.html            @ใส่ชื่อ-onew
-# /js/settings.js           @ใส่ชื่อ-onew
 
 # เต
 # /gas/Loans.gs             @ใส่ชื่อ-te
@@ -64,6 +61,10 @@
 # /styleguide.html          @ใส่ชื่อ-baitong
 # /dashboard.html           @ใส่ชื่อ-baitong
 # /js/dashboard.js          @ใส่ชื่อ-baitong
+# /import.html              @ใส่ชื่อ-baitong
+# /js/import.js             @ใส่ชื่อ-baitong
+# /settings.html            @ใส่ชื่อ-baitong
+# /js/settings.js           @ใส่ชื่อ-baitong
 
 # เฟิร์ส
 # /docs/rules.md            @ใส่ชื่อ-first

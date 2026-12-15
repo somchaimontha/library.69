@@ -1,7 +1,7 @@
 /**
  * ไฟล์: js/importParser.js
  * ผู้รับผิดชอบหลัก: ลี · ใบงาน L4 · สัปดาห์ 4
- * ใช้โดย: js/import.js (ออนิว) · ไม่มีโค้ดหน้าจอในไฟล์นี้
+ * ใช้โดย: js/import.js (ใบตอง) · ไม่มีโค้ดหน้าจอในไฟล์นี้
  *
  * parseStudentFile(arrayBuffer) → { rows, problems, summary }
  *   rows     = [{ student_code, prefix, first_name_th, ... }]  เฉพาะแถวที่ผ่าน
