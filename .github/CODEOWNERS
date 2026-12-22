@@ -7,82 +7,82 @@
 #   3. ใส่หลายคนในบรรทัดเดียวได้ เช่น @คนที่1 @คนที่2 (คนใดคนหนึ่ง approve ก็พอ)
 #   4. เจ้าของต้องรับคำเชิญเข้า repo แล้ว (สิทธิ์ Write) ไม่อย่างนั้นบรรทัดนั้นจะไม่มีผล
 # บรรทัดที่อยู่ล่างกว่าชนะบรรทัดบน
-# ทีมปีนี้ 10 คน: แชม+เกอร์ คนเดียวกัน · เฟิร์ส+ขวัญ คนเดียวกัน (ใส่ชื่อ GitHub เดียวกันในทั้งสองป้าย)
+# ทุกบรรทัดมีเจ้าของอย่างน้อย 2 คน (เจ้าของหลัก + คนที่ทำคู่กัน) เพราะ GitHub ไม่ให้ approve PR ของตัวเอง
+# ทีมปีนี้ 11 คน: เฟิร์ส+ขวัญ คนเดียวกัน · ป้าย te (เต) = ปอ · ป้าย cham (แชม) = แซม
 #
-# TODO(ger): กรอกชื่อผู้ใช้ GitHub ของทุกคนร่วมกับครู แล้วตรวจว่าไม่มีคำเตือนสีเหลืองบนหน้าไฟล์นี้
 
 # ครูเป็นเจ้าของทุกไฟล์ที่ไม่ได้ระบุไว้ด้านล่าง
-# *                         @ใส่ชื่อ-ครู
+*                         @somchaimontha
 
 # ส่วนกลาง
-# /js/config.js             @ใส่ชื่อ-ครู @ใส่ชื่อ-ger
-# /js/api.js                @ใส่ชื่อ-ครู @ใส่ชื่อ-te
-# /js/common.js             @ใส่ชื่อ-ครู @ใส่ชื่อ-pai
-# /gas/Code.gs              @ใส่ชื่อ-ครู @ใส่ชื่อ-te
-# /gas/Db.gs                @ใส่ชื่อ-ครู @ใส่ชื่อ-lee
-# /gas/Setup.gs             @ใส่ชื่อ-ครู @ใส่ชื่อ-lee
-# /docs/api.md              @ใส่ชื่อ-ครู @ใส่ชื่อ-first @ใส่ชื่อ-nana
+/js/config.js             @somchaimontha @Tigercub12
+/js/api.js                @somchaimontha @pallruos-code
+/js/common.js             @somchaimontha @pairatchanee28-cyber
+/gas/Code.gs              @somchaimontha @pallruos-code
+/gas/Db.gs                @somchaimontha @leenannapatj05-lgtm
+/gas/Setup.gs             @somchaimontha @leenannapatj05-lgtm
+/docs/api.md              @somchaimontha @wrwathnkxt-creator @kartthidawachrkulchr-hue
 
 # ไอซ์
-# /gas/Auth.gs              @ใส่ชื่อ-ice
+/gas/Auth.gs              @lce15250919-create @pairatchanee28-cyber
 
 # ปาย
-# /login.html               @ใส่ชื่อ-pai
-# /js/login.js              @ใส่ชื่อ-pai
-# /counter.html             @ใส่ชื่อ-pai
-# /js/counter.js            @ใส่ชื่อ-pai
-# /my-loans.html            @ใส่ชื่อ-pai
-# /js/my-loans.js           @ใส่ชื่อ-pai
+/login.html               @pairatchanee28-cyber @lce15250919-create
+/js/login.js              @pairatchanee28-cyber @lce15250919-create
+/counter.html             @pairatchanee28-cyber @pallruos-code
+/js/counter.js            @pairatchanee28-cyber @pallruos-code
+/my-loans.html            @pairatchanee28-cyber @pallruos-code
+/js/my-loans.js           @pairatchanee28-cyber @pallruos-code
 
 # ลี
-# /gas/Books.gs             @ใส่ชื่อ-lee
-# /gas/Import.gs            @ใส่ชื่อ-lee
-# /js/importParser.js       @ใส่ชื่อ-lee
-# /samples/                 @ใส่ชื่อ-lee
+/gas/Books.gs             @leenannapatj05-lgtm @newr2839-cmd
+/gas/Import.gs            @leenannapatj05-lgtm @lce15250919-create @tpakdeesai-hash
+/js/importParser.js       @leenannapatj05-lgtm @lce15250919-create @tpakdeesai-hash
+/samples/                 @leenannapatj05-lgtm @lce15250919-create @tpakdeesai-hash
 
 # ออนิว
-# /index.html               @ใส่ชื่อ-onew
-# /js/search.js             @ใส่ชื่อ-onew
-# /books.html               @ใส่ชื่อ-onew
-# /js/books.js              @ใส่ชื่อ-onew
-# /js/cover.js              @ใส่ชื่อ-onew
+/index.html               @newr2839-cmd @leenannapatj05-lgtm @daychi2000-del
+/js/search.js             @newr2839-cmd @leenannapatj05-lgtm @daychi2000-del
+/books.html               @newr2839-cmd @leenannapatj05-lgtm @daychi2000-del
+/js/books.js              @newr2839-cmd @leenannapatj05-lgtm @daychi2000-del
+/js/cover.js              @newr2839-cmd @leenannapatj05-lgtm @daychi2000-del
 
 # เต
-# /gas/Loans.gs             @ใส่ชื่อ-te
+/gas/Loans.gs             @pallruos-code @wrwathnkxt-creator @daychi2000-del
 
 # วิทย์
-# /gas/Fines.gs             @ใส่ชื่อ-wit
-# /gas/Covers.gs            @ใส่ชื่อ-wit
-# /gas/Dashboard.gs         @ใส่ชื่อ-wit
+/gas/Fines.gs             @daychi2000-del @pallruos-code @tpakdeesai-hash
+/gas/Covers.gs            @daychi2000-del @pallruos-code @tpakdeesai-hash
+/gas/Dashboard.gs         @daychi2000-del @pallruos-code @tpakdeesai-hash
 
 # ใบตอง
-# /css/                     @ใส่ชื่อ-baitong
-# /img/                     @ใส่ชื่อ-baitong
-# /styleguide.html          @ใส่ชื่อ-baitong
-# /dashboard.html           @ใส่ชื่อ-baitong
-# /js/dashboard.js          @ใส่ชื่อ-baitong
-# /import.html              @ใส่ชื่อ-baitong
-# /js/import.js             @ใส่ชื่อ-baitong
-# /settings.html            @ใส่ชื่อ-baitong
-# /js/settings.js           @ใส่ชื่อ-baitong
+/css/                     @tpakdeesai-hash @daychi2000-del
+/img/                     @tpakdeesai-hash @daychi2000-del
+/styleguide.html          @tpakdeesai-hash @daychi2000-del
+/dashboard.html           @tpakdeesai-hash @daychi2000-del
+/js/dashboard.js          @tpakdeesai-hash @daychi2000-del
+/import.html              @tpakdeesai-hash @leenannapatj05-lgtm @lce15250919-create
+/js/import.js             @tpakdeesai-hash @leenannapatj05-lgtm @lce15250919-create
+/settings.html            @tpakdeesai-hash @leenannapatj05-lgtm @lce15250919-create
+/js/settings.js           @tpakdeesai-hash @leenannapatj05-lgtm @lce15250919-create
 
 # เฟิร์ส
-# /docs/rules.md            @ใส่ชื่อ-first
-# /docs/data-dictionary.md  @ใส่ชื่อ-first @ใส่ชื่อ-lee
+/docs/rules.md            @wrwathnkxt-creator @pallruos-code
+/docs/data-dictionary.md  @wrwathnkxt-creator @leenannapatj05-lgtm
 
 # นาน่า
-# /docs/manual.md           @ใส่ชื่อ-nana
+/docs/manual.md           @kartthidawachrkulchr-hue @somchaimontha
 
 # ขวัญ
-# /docs/test-cases.md       @ใส่ชื่อ-kwan
+/docs/test-cases.md       @wrwathnkxt-creator @kartthidawachrkulchr-hue
 
 # แชม
-# /docs/project.md          @ใส่ชื่อ-cham
+/docs/project.md          @chinonangsawhinm-cmd @somchaimontha
 
 # เกอร์
-# /.github/                 @ใส่ชื่อ-ger @ใส่ชื่อ-ครู
-# /README.md                @ใส่ชื่อ-ger
-# /CONTRIBUTING.md          @ใส่ชื่อ-ger
+/.github/                 @Tigercub12 @somchaimontha
+/README.md                @Tigercub12 @somchaimontha
+/CONTRIBUTING.md          @Tigercub12 @somchaimontha
 
-# บันทึกการเรียนรู้: แต่ละคนแก้ของตัวเองได้ ครูรีวิว
-# /docs/learning-log/       @ใส่ชื่อ-ครู
+# บันทึกการเรียนรู้: แต่ละคนแก้ของตัวเองได้ เพื่อนคนไหนก็ approve ได้ (ใบงานสัปดาห์ที่ 1)
+/docs/learning-log/       @somchaimontha @chinonangsawhinm-cmd @Tigercub12 @wrwathnkxt-creator @leenannapatj05-lgtm @lce15250919-create @pairatchanee28-cyber @newr2839-cmd @pallruos-code @daychi2000-del @tpakdeesai-hash @kartthidawachrkulchr-hue

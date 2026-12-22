@@ -6,22 +6,22 @@
  * ครูกรอกชื่อผู้ใช้ GitHub ในช่อง github (ต้องตรงกับไฟล์ .github/CODEOWNERS)
  * ถ้านักเรียนน้อยกว่า 12 คน ให้คนหนึ่งรับหลาย key ได้ โดยใส่ชื่อเดียวกันซ้ำ
  *
- * ทีมปีนี้ 10 คน: แชม+เกอร์ เป็นคนเดียวกัน และ เฟิร์ส+ขวัญ เป็นคนเดียวกัน
- * (key และป้าย TODO ยังแยกกันเหมือนเดิม แต่ช่อง github ใส่ชื่อเดียวกันทั้งสองแถว)
+ * ทีมปีนี้ 11 คน: เฟิร์ส+ขวัญ เป็นคนเดียวกัน · ป้าย te ชื่อเล่น ปอ · ป้าย cham ชื่อเล่น แซม
+ * (key และป้าย TODO ยังเป็นชื่อเดิม · first กับ kwan ใส่ github ชื่อเดียวกัน)
  */
 const TEAM = [
-  { key: 'cham',    name: 'แชม',   role: 'Project Manager (คนเดียวกับเกอร์)', github: '' },
-  { key: 'ger',     name: 'เกอร์',  role: 'GitHub Master (คนเดียวกับแชม)', github: '' },
-  { key: 'first',   name: 'เฟิร์ส', role: 'System Analyst (คนเดียวกับขวัญ)', github: '' },
-  { key: 'lee',     name: 'ลี',    role: 'Data Engineer',     github: '' },
-  { key: 'ice',     name: 'ไอซ์',   role: 'Auth & Security',   github: '' },
-  { key: 'pai',     name: 'ปาย',   role: 'Frontend',          github: '' },
-  { key: 'onew',    name: 'ออนิว', role: 'Frontend',          github: '' },
-  { key: 'te',      name: 'เต',    role: 'Backend',           github: '' },
-  { key: 'wit',     name: 'วิทย์',  role: 'Backend',           github: '' },
-  { key: 'baitong', name: 'ใบตอง', role: 'UX/UI + หน้านำเข้าและตั้งค่า', github: '' },
-  { key: 'nana',    name: 'นาน่า', role: 'Technical Writer',  github: '' },
-  { key: 'kwan',    name: 'ขวัญ',  role: 'QA Tester (คนเดียวกับเฟิร์ส)', github: '' }
+  { key: 'cham',    name: 'แซม',   role: 'Project Manager', github: 'chinonangsawhinm-cmd' },
+  { key: 'ger',     name: 'เกอร์',  role: 'GitHub Master', github: 'Tigercub12' },
+  { key: 'first',   name: 'เฟิร์ส', role: 'System Analyst (คนเดียวกับขวัญ)', github: 'wrwathnkxt-creator' },
+  { key: 'lee',     name: 'ลี',    role: 'Data Engineer',     github: 'leenannapatj05-lgtm' },
+  { key: 'ice',     name: 'ไอซ์',   role: 'Auth & Security',   github: 'lce15250919-create' },
+  { key: 'pai',     name: 'ปาย',   role: 'Frontend',          github: 'pairatchanee28-cyber' },
+  { key: 'onew',    name: 'ออนิว', role: 'Frontend',          github: 'newr2839-cmd' },
+  { key: 'te',      name: 'ปอ',    role: 'Backend (ป้าย te)',           github: 'pallruos-code' },
+  { key: 'wit',     name: 'วิทย์',  role: 'Backend',           github: 'daychi2000-del' },
+  { key: 'baitong', name: 'ใบตอง', role: 'UX/UI + หน้านำเข้าและตั้งค่า', github: 'tpakdeesai-hash' },
+  { key: 'nana',    name: 'นาน่า', role: 'Technical Writer',  github: 'kartthidawachrkulchr-hue' },
+  { key: 'kwan',    name: 'ขวัญ',  role: 'QA Tester (คนเดียวกับเฟิร์ส)', github: 'wrwathnkxt-creator' }
 ];
 
 // โมดูล = กลุ่มไฟล์ที่มีเจ้าของหลัก 1 คน · helpers = คนที่ทำงานคู่กัน
