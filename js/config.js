@@ -7,9 +7,9 @@
  */
 const CONFIG = {
   ENV: 'DEV',                 // DEV = ใช้ Sheet ข้อมูลจำลอง · PROD = ข้อมูลจริง (เปลี่ยนในสัปดาห์ที่ 8)
-  USE_MOCK: true,             // true = ใช้ข้อมูลจำลองใน js/mock.js ไม่ต้องมี Apps Script
+  USE_MOCK: true,             // true = ใช้ข้อมูลจำลอง · เปิดใช้ DEV ทีละหน้าด้วย ?mock=0 จนกว่า action ส่วนใหญ่จะเสร็จ
   API_URL: {
-    DEV: '',                  // วาง URL ของ Web App ชุด DEV (ลงท้ายด้วย /exec)
+    DEV: 'https://script.google.com/macros/s/AKfycbyf09mqyLyAWH6wRKug3BOZtgKCdQb7ITyTnLdOv0slQwBJHB7JTZz7fKna-Q2gd5-_wg/exec',   // Web App ชุด DEV
     PROD: ''
   },
   COLLEGE_NAME: 'วิทยาลัยการอาชีพแม่สะเรียง',
